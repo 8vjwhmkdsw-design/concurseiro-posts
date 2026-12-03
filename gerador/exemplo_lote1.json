@@ -1,0 +1,227 @@
+[
+ {
+  "s": "NEWS",
+  "ic": "badge",
+  "hook": "PC PE: inscrições vão até 16/12",
+  "ans": "São {y:1.315 vagas} de nível superior, com salários de **R$ 5.667,92 a R$ 13.560**.",
+  "steps": [
+   [
+    "Agente",
+    "1.200 vagas"
+   ],
+   [
+    "Escrivão",
+    "70 vagas"
+   ],
+   [
+    "Delegado",
+    "45 vagas"
+   ],
+   [
+    "Banca",
+    "Cebraspe"
+   ],
+   [
+    "Provas",
+    "7/3/2027 e 14/3/2027"
+   ]
+  ],
+  "peg": "Inscrições até as **18h de 16/12/2026**, no site do Cebraspe. Taxa de R$ 250 a R$ 350.",
+  "fonte": "Fonte: edital nº 1/2026 PC PE. Confira sempre o edital oficial."
+ },
+ {
+  "s": "DICA",
+  "ic": "list",
+  "hook": "Estude pelo edital verticalizado",
+  "ans": "Transforme o conteúdo do edital em uma {y:lista de checagem} e marque cada assunto que você estudou e revisou.",
+  "steps": [
+   [
+    "1. Copie",
+    "cada tópico do edital"
+   ],
+   [
+    "2. Crie colunas",
+    "teoria · questões · revisão"
+   ],
+   [
+    "3. Marque",
+    "o que já fez"
+   ],
+   [
+    "4. Priorize",
+    "o que mais cai"
+   ]
+  ],
+  "regra": "Se não está no edital, não é prioridade agora."
+ },
+ {
+  "s": "PT",
+  "ic": "porque",
+  "hook": "Porque, por que, por quê ou porquê?",
+  "ans": "São quatro formas, e cada uma tem o seu lugar.",
+  "steps": [
+   [
+    "Por que",
+    "pergunta: “Por que você estuda?”"
+   ],
+   [
+    "Por quê",
+    "fim de frase: “Estuda por quê?”"
+   ],
+   [
+    "Porque",
+    "resposta: “Porque quero passar.”"
+   ],
+   [
+    "O porquê",
+    "substantivo: “Não sei o porquê.”"
+   ]
+  ],
+  "regra": "Fim de frase ganha acento. Com artigo antes, vira substantivo: o porquê."
+ },
+ {
+  "s": "NEWS",
+  "ic": "building",
+  "hook": "Receita Federal: edital até 3 de janeiro",
+  "ans": "O concurso foi autorizado em 03/07/2026 com {y:146 vagas} de nível superior.",
+  "steps": [
+   [
+    "Analista-Tributário",
+    "116 vagas"
+   ],
+   [
+    "Auditor-Fiscal",
+    "30 vagas"
+   ],
+   [
+    "Banca",
+    "ainda a definir"
+   ],
+   [
+    "Prazo do edital",
+    "até 03/01/2027"
+   ]
+  ],
+  "peg": "Autorizado ainda não é edital publicado. Comece a estudar pelo último edital (2022).",
+  "fonte": "Fonte: Portaria MGI nº 5.505/2026. Confira sempre as fontes oficiais."
+ },
+ {
+  "s": "DICA",
+  "ic": "clock",
+  "hook": "Revisão espaçada: o segredo para não esquecer",
+  "ans": "Revise o mesmo assunto em {y:intervalos cada vez maiores}. Cada revisão leva poucos minutos.",
+  "steps": [
+   [
+    "24 horas",
+    "primeira revisão"
+   ],
+   [
+    "7 dias",
+    "segunda revisão"
+   ],
+   [
+    "30 dias",
+    "terceira revisão"
+   ],
+   [
+    "Véspera",
+    "revisão final"
+   ]
+  ],
+  "regra": "Revise resolvendo questões, não só relendo o resumo."
+ },
+ {
+  "s": "RLM",
+  "ic": "opposite",
+  "hook": "Como negar “Todo A é B”?",
+  "ans": "A negação de “Todo A é B” é {y:“Algum A não é B”}.",
+  "ex": [
+   "<s>Nenhum concurseiro é disciplinado.</s>",
+   "Algum concurseiro não é disciplinado."
+  ],
+  "peg": "“Nenhum A é B” NÃO é a negação de “Todo A é B”. Basta um exemplo contrário para negar o “todo”."
+ },
+ {
+  "s": "DICA",
+  "ic": "signpost",
+  "hook": "Previsto, autorizado ou edital publicado?",
+  "ans": "Cada notícia de concurso está numa fase diferente. Saber qual é ajuda a planejar.",
+  "steps": [
+   [
+    "Solicitado",
+    "o órgão pediu, sem garantia"
+   ],
+   [
+    "Autorizado",
+    "governo liberou as vagas"
+   ],
+   [
+    "Banca definida",
+    "edital está perto"
+   ],
+   [
+    "Edital publicado",
+    "inscrições e data da prova"
+   ]
+  ],
+  "regra": "Comece a estudar no “autorizado”. Quem espera o edital perde meses."
+ },
+ {
+  "s": "DICA",
+  "ic": "magnifier",
+  "hook": "5 coisas para conferir em todo edital",
+  "ans": "Antes de pagar a inscrição, leia o edital e confira {y:estes pontos}:",
+  "steps": [
+   [
+    "Requisitos",
+    "escolaridade e idade"
+   ],
+   [
+    "Conteúdo",
+    "o que cai e o peso"
+   ],
+   [
+    "Etapas",
+    "objetiva, discursiva, TAF"
+   ],
+   [
+    "Datas",
+    "inscrição, isenção e prova"
+   ],
+   [
+    "Taxa",
+    "valor e regras de isenção"
+   ]
+  ],
+  "regra": "Salve o edital e anote as datas no calendário."
+ },
+ {
+  "s": "DIR",
+  "ic": "balance",
+  "hook": "LIMPE: os princípios da Administração",
+  "ans": "O art. 37 da Constituição traz os {y:cinco princípios} da Administração Pública.",
+  "steps": [
+   [
+    "L",
+    "Legalidade"
+   ],
+   [
+    "I",
+    "Impessoalidade"
+   ],
+   [
+    "M",
+    "Moralidade"
+   ],
+   [
+    "P",
+    "Publicidade"
+   ],
+   [
+    "E",
+    "Eficiência"
+   ]
+  ],
+  "peg": "Eficiência entrou depois, pela Emenda Constitucional nº 19/1998."
+ }
+]
