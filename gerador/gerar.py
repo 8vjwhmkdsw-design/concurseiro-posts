@@ -7,64 +7,71 @@ sys.path.insert(0, HERE)
 OUT = os.path.abspath(sys.argv[2]) if len(sys.argv) > 2 else os.path.join(HERE, 'out')
 os.makedirs(OUT, exist_ok=True)
 FK = os.path.join(HERE, 'fonts') + '/'
-COL = {'NEWS': ('#e8456b', 'Notícia de concurso'), 'DICA': ('#6b4fd8', 'Dica de estudo'), 'PT': ('#2f6fe0', 'Língua Portuguesa'), 'RLM': ('#f28c28', 'Raciocínio Lógico'), 'DIR': ('#1f9d55', 'Direito Administrativo')}
-
-def md(s):
-    s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
-    s = re.sub(r'\{y:(.+?)\}', r'<span class="hl">\1</span>', s)
-    return s
+COL = {'NEWS': ('#d9344f', 'Notícia de concurso'), 'DICA': ('#6b4fd8', 'Dica de estudo'), 'PT': ('#2f6fe0', 'Língua Portuguesa'), 'RLM': ('#d9731a', 'Raciocínio Lógico'), 'DIR': ('#1f9d55', 'Direito Administrativo')}
 
 D = json.load(open(sys.argv[1], encoding='utf-8'))
 
-CSS = f'''
+CSS = f"""
 @font-face{{font-family:Kalam;font-weight:700;src:url({FK}kalam-latin-700-normal.woff2)}}
 *{{margin:0;padding:0;box-sizing:border-box}}
-body{{width:1080px;height:1350px;overflow:hidden;font-family:Poppins;color:#1d2140;background:#fdf8ec;
- background-image:radial-gradient(#e6dcc4 2.2px,transparent 2.4px);background-size:36px 36px;padding:70px 80px;position:relative}}
-.top{{display:flex;justify-content:space-between;align-items:center}}
-.chip{{background:#1d2140;color:#fff;font-weight:700;font-size:24px;letter-spacing:2px;padding:12px 24px;border-radius:40px}}
-.num{{font-family:Kalam;font-weight:700;font-size:40px;border:4px solid #1d2140;border-radius:14px;padding:4px 18px;transform:rotate(3deg);background:#fff}}
-.tag{{display:inline-block;color:#fff;font-weight:700;font-size:28px;padding:8px 22px;border-radius:12px;margin-top:46px}}
-.hookrow{{display:flex;align-items:center;gap:30px;margin-top:22px}}
-h1{{font-family:Kalam;font-weight:700;font-size:94px;line-height:1.02;flex:1}}
-.ans{{font-size:44px;line-height:1.38;margin-top:34px;font-weight:500}}
-.ans b{{font-weight:800}}
-.hl{{background:linear-gradient(transparent 52%,#ffd84d 52%);font-weight:800;padding:0 4px}}
-.box{{margin-top:34px;border-radius:20px;padding:24px 30px;font-size:33px;line-height:1.35;border:4px solid;background:#fff;box-shadow:6px 6px 0 rgba(29,33,64,.12)}}
-.box h3{{font-family:Kalam;font-size:40px;margin-bottom:4px}}
-.peg{{border-color:#e03a3a}} .peg h3{{color:#e03a3a}}
-.regra{{border-color:#1f9d55}} .regra h3{{color:#1f9d55}}
-.steps{{margin-top:34px;display:flex;flex-direction:column;gap:12px}}
-.st{{display:flex;align-items:center;gap:22px;font-size:34px;background:#fff;border-radius:16px;padding:12px 22px;border:3px solid #1d2140}}
-.st b{{min-width:290px;font-weight:800}}
-.ex{{margin-top:30px;display:flex;flex-direction:column;gap:14px}}
-.ex div{{font-size:33px;line-height:1.35;background:#fff;border-radius:16px;padding:16px 24px;border-left:12px solid #1f9d55}}
-.ex div.no{{border-left-color:#e03a3a;color:#777}}
-body.c h1{{font-size:80px}} body.c .ans{{font-size:39px;margin-top:22px}} body.c .tag{{margin-top:34px}} body.c .steps{{margin-top:24px;gap:9px}} body.c .st{{font-size:30px;padding:8px 20px}} body.c .st b{{min-width:250px}} body.c .box{{margin-top:24px;font-size:30px;padding:18px 26px}}
-.fonte{{margin-top:20px;font-size:22px;color:#5a5f78}}
-.foot{{position:absolute;left:80px;right:80px;bottom:60px;display:flex;justify-content:space-between;align-items:center}}
-.h{{font-family:Kalam;font-weight:700;font-size:38px}}
-.save{{background:#ffd84d;font-weight:700;font-size:28px;padding:12px 26px;border-radius:40px}}
-'''
+body{{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;color:#1d2140;position:relative;
+ background-color:#fbf8f1;background-image:linear-gradient(#ece6d6 1.5px,transparent 1.5px),linear-gradient(90deg,#ece6d6 1.5px,transparent 1.5px);background-size:45px 45px;padding:72px 84px}}
+.head{{display:flex;justify-content:space-between;align-items:center;padding-bottom:18px;border-bottom:4px solid #1d2140}}
+.cat{{font-weight:800;font-size:24px;letter-spacing:4px;text-transform:uppercase;display:flex;align-items:center;gap:14px}}
+.cat i{{width:18px;height:18px;display:inline-block}}
+.hh{{font-size:22px;font-weight:600;color:#5a5f78}}
+h1{{font-weight:800;font-size:78px;line-height:1.1;letter-spacing:-2px;margin-top:44px}}
+.mk{{background:linear-gradient(100deg,rgba(255,214,64,0) .8%,#ffd640 2.6%,#ffe27a 6%,rgba(255,214,64,.75) 92%,rgba(255,214,64,0) 97%) 0 88%/100% 62% no-repeat;border-radius:.6em .25em .7em .3em;padding:0 .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone}}
+.ans{{font-size:37px;line-height:1.42;margin-top:30px;font-weight:500;color:#2b2f45}}
+.ans b{{font-weight:800;color:#1d2140}}
+.stat{{display:flex;align-items:baseline;gap:22px;margin-top:26px}}
+.stat b{{font-size:150px;font-weight:800;letter-spacing:-5px;line-height:.9}}
+.stat span{{font-size:34px;font-weight:700;line-height:1.15}}
+.rows{{margin-top:30px;border-top:2px solid #1d2140}}
+.row{{display:flex;gap:28px;padding:15px 4px;border-bottom:2px dashed #c9c1ad;font-size:32px;line-height:1.3}}
+.row b{{flex:none;width:300px;font-weight:800}}
+.row span{{color:#2b2f45}}
+.ex{{margin-top:30px;display:flex;flex-direction:column;gap:16px}}
+.ex div{{font-size:33px;line-height:1.38;padding-left:58px;position:relative}}
+.ex div:before{{position:absolute;left:0;top:-2px;font-family:Kalam;font-size:46px;font-weight:700}}
+.ex .ok:before{{content:"✓";color:#1f8a4c}} .ex .no:before{{content:"✗";color:#d63a3a}}
+.ex .no{{color:#8a8ea3}}
+.note{{position:relative;margin:44px 10px 0 30px;background:#ffe36e;padding:30px 36px 28px;transform:rotate(-1.4deg);box-shadow:0 14px 26px -10px rgba(60,45,0,.35);font-size:31px;line-height:1.38}}
+.note:before{{content:"";position:absolute;top:-18px;left:50%;width:170px;height:38px;margin-left:-85px;background:rgba(255,255,255,.55);transform:rotate(2deg);box-shadow:0 1px 3px rgba(0,0,0,.08)}}
+.note h3{{font-family:Kalam;font-weight:700;font-size:44px;color:#c42d2d;line-height:1;margin-bottom:8px}}
+.note b{{font-weight:800}}
+.gold{{margin-top:40px;background:#1d2140;color:#fff;border-radius:6px;padding:28px 36px;font-size:31px;line-height:1.38;font-weight:500}}
+.gold small{{display:block;color:#ffd640;font-weight:800;font-size:21px;letter-spacing:4px;margin-bottom:8px}}
+.gold b{{color:#ffd640}}
+.fonte{{margin-top:18px;font-size:21px;color:#6b7087}}
+.foot{{position:absolute;left:84px;right:84px;bottom:56px;display:flex;justify-content:space-between;align-items:center;font-size:23px;font-weight:600;color:#5a5f78}}
+.foot .save{{font-family:Kalam;font-weight:700;font-size:34px;color:#1d2140}}
+"""
+
+def md(s):
+    s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
+    s = re.sub(r'\{y:(.+?)\}', r'<span class="mk">\1</span>', s)
+    return s
 
 def page(i, d):
     c, nome = COL[d['s']]
-    body = f'<div class="top"><span class="chip">{"FIQUE DE OLHO" if d["s"]=="NEWS" else "DICA RÁPIDA"} · CONCURSOS</span></div>'
-    body += f'<span class="tag" style="background:{c}">{nome}</span>'
-    body += f'<div class="hookrow"><h1>{d["hook"]}</h1>{svg(d["ic"],170)}</div>'
+    body = f'<div id="c"><div class="head"><span class="cat" style="color:{c}"><i style="background:{c}"></i>{nome}</span><span class="hh">@concurseiroemateriais</span></div>'
+    body += f'<h1>{md(d["hook"])}</h1>'
+    if 'stat' in d:
+        body += f'<div class="stat"><b style="color:{c}">{d["stat"][0]}</b><span>{d["stat"][1]}</span></div>'
     body += f'<div class="ans">{md(d["ans"])}</div>'
     if 'steps' in d:
-        body += '<div class="steps">' + ''.join(f'<div class="st"><b style="color:{c}">{a}</b>{b}</div>' for a, b in d['steps']) + '</div>'
+        body += '<div class="rows">' + ''.join(f'<div class="row"><b>{a}</b><span>{md(b)}</span></div>' for a, b in d['steps']) + '</div>'
     if 'ex' in d:
-        body += '<div class="ex">' + ''.join(f'<div class="{"no" if "<s>" in e else ""}">{"✗ " if "<s>" in e else "✓ "}{e.replace("<s>","").replace("</s>","")}</div>' for e in d['ex']) + '</div>'
+        body += '<div class="ex">' + ''.join(f'<div class="{"no" if "<s>" in e else "ok"}">{e.replace("<s>","").replace("</s>","")}</div>' for e in d['ex']) + '</div>'
     if 'peg' in d:
-        body += f'<div class="box peg"><h3>Pegadinha da banca</h3>{md(d["peg"])}</div>'
+        body += f'<div class="note"><h3>{"Fique atento!" if d["s"]=="NEWS" else "Pegadinha da banca!"}</h3>{md(d["peg"])}</div>'
     if 'regra' in d:
-        body += f'<div class="box regra"><h3>Regra de ouro</h3>{md(d["regra"])}</div>'
+        body += f'<div class="gold"><small>REGRA DE OURO</small>{md(d["regra"])}</div>'
     if 'fonte' in d:
         body += f'<div class="fonte">{d["fonte"]}</div>'
-    body += '<div class="foot"><span class="h">@concurseiroemateriais</span><span class="save">Salve para revisar</span></div>'
-    return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body class="{'c' if 'steps' in d else ''}">{body}</body></html>'
+    body += '</div><div class="foot"><span>Concursos · dicas e notícias</span><span class="save">salve para revisar →</span></div>'
+    return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}</body></html>'
 
 async def main():
     async with async_playwright() as p:
@@ -75,8 +82,11 @@ async def main():
             f = f'{OUT}/post_{i:02d}.html'
             open(f, 'w').write(page(i, d))
             await pg.goto('file://' + f); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(200)
-            h = await pg.evaluate('document.querySelector(".foot").getBoundingClientRect().top - Math.max(...[...document.body.children].filter(e=>!e.classList.contains("foot")).map(e=>e.getBoundingClientRect().bottom))')
-            print(i, 'folga', round(h))
+            h = await pg.evaluate('''() => { const c=document.getElementById("c"), f=document.querySelector(".foot");
+              const fits=k=>{c.style.zoom=k; return f.getBoundingClientRect().top - c.getBoundingClientRect().bottom >= 34;};
+              let lo=0.72, hi=1.32; if(fits(hi)) return 34; for(let n=0;n<14;n++){const m=(lo+hi)/2; if(fits(m)) lo=m; else hi=m;}
+              fits(lo); return Math.round(lo*100); }''')
+            print(i, 'escala %', h)
             await pg.screenshot(path=f'{OUT}/Post_{i:02d}.png')
         await b.close()
 asyncio.run(main())

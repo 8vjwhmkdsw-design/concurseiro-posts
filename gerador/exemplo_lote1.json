@@ -2,8 +2,8 @@
  {
   "s": "NEWS",
   "ic": "badge",
-  "hook": "PC PE: inscrições vão até 16/12",
-  "ans": "São {y:1.315 vagas} de nível superior, com salários de **R$ 5.667,92 a R$ 13.560**.",
+  "hook": "PC PE: inscrições vão até {y:16 de dezembro}",
+  "ans": "Salários de **R$ 5.667,92 a R$ 13.560**. Banca: Cebraspe.",
   "steps": [
    [
     "Agente",
@@ -18,21 +18,21 @@
     "45 vagas"
    ],
    [
-    "Banca",
-    "Cebraspe"
-   ],
-   [
     "Provas",
     "7/3/2027 e 14/3/2027"
    ]
   ],
   "peg": "Inscrições até as **18h de 16/12/2026**, no site do Cebraspe. Taxa de R$ 250 a R$ 350.",
-  "fonte": "Fonte: edital nº 1/2026 PC PE. Confira sempre o edital oficial."
+  "fonte": "Fonte: edital nº 1/2026 PC PE. Confira sempre o edital oficial.",
+  "stat": [
+   "1.315",
+   "vagas de nível<br>superior"
+  ]
  },
  {
   "s": "DICA",
   "ic": "list",
-  "hook": "Estude pelo edital verticalizado",
+  "hook": "Estude pelo {y:edital verticalizado}",
   "ans": "Transforme o conteúdo do edital em uma {y:lista de checagem} e marque cada assunto que você estudou e revisou.",
   "steps": [
    [
@@ -57,7 +57,7 @@
  {
   "s": "PT",
   "ic": "porque",
-  "hook": "Porque, por que, por quê ou porquê?",
+  "hook": "Porque, por que, por quê ou {y:porquê}?",
   "ans": "São quatro formas, e cada uma tem o seu lugar.",
   "steps": [
    [
@@ -82,8 +82,8 @@
  {
   "s": "NEWS",
   "ic": "building",
-  "hook": "Receita Federal: edital até 3 de janeiro",
-  "ans": "O concurso foi autorizado em 03/07/2026 com {y:146 vagas} de nível superior.",
+  "hook": "Receita Federal: edital até {y:3 de janeiro}",
+  "ans": "Concurso autorizado em 03/07/2026, para nível superior.",
   "steps": [
    [
     "Analista-Tributário",
@@ -96,19 +96,19 @@
    [
     "Banca",
     "ainda a definir"
-   ],
-   [
-    "Prazo do edital",
-    "até 03/01/2027"
    ]
   ],
   "peg": "Autorizado ainda não é edital publicado. Comece a estudar pelo último edital (2022).",
-  "fonte": "Fonte: Portaria MGI nº 5.505/2026. Confira sempre as fontes oficiais."
+  "fonte": "Fonte: Portaria MGI nº 5.505/2026. Confira sempre as fontes oficiais.",
+  "stat": [
+   "146",
+   "vagas<br>autorizadas"
+  ]
  },
  {
   "s": "DICA",
   "ic": "clock",
-  "hook": "Revisão espaçada: o segredo para não esquecer",
+  "hook": "Revisão espaçada: o segredo para {y:não esquecer}",
   "ans": "Revise o mesmo assunto em {y:intervalos cada vez maiores}. Cada revisão leva poucos minutos.",
   "steps": [
    [
@@ -133,8 +133,8 @@
  {
   "s": "RLM",
   "ic": "opposite",
-  "hook": "Como negar “Todo A é B”?",
-  "ans": "A negação de “Todo A é B” é {y:“Algum A não é B”}.",
+  "hook": "Como negar {y:“Todo A é B”}?",
+  "ans": "Para negar “Todo concurseiro é disciplinado”, basta {y:um exemplo contrário}: “Algum A não é B”.",
   "ex": [
    "<s>Nenhum concurseiro é disciplinado.</s>",
    "Algum concurseiro não é disciplinado."
@@ -144,7 +144,7 @@
  {
   "s": "DICA",
   "ic": "signpost",
-  "hook": "Previsto, autorizado ou edital publicado?",
+  "hook": "Previsto, autorizado ou {y:edital publicado}?",
   "ans": "Cada notícia de concurso está numa fase diferente. Saber qual é ajuda a planejar.",
   "steps": [
    [
@@ -169,7 +169,7 @@
  {
   "s": "DICA",
   "ic": "magnifier",
-  "hook": "5 coisas para conferir em todo edital",
+  "hook": "5 coisas para conferir em {y:todo edital}",
   "ans": "Antes de pagar a inscrição, leia o edital e confira {y:estes pontos}:",
   "steps": [
    [
@@ -198,7 +198,7 @@
  {
   "s": "DIR",
   "ic": "balance",
-  "hook": "LIMPE: os princípios da Administração",
+  "hook": "{y:LIMPE}: os princípios da Administração",
   "ans": "O art. 37 da Constituição traz os {y:cinco princípios} da Administração Pública.",
   "steps": [
    [
