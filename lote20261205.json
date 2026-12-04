@@ -1,0 +1,66 @@
+[
+ {
+  "s": "DICA",
+  "hook": "O que anotar no caderno de {y:erros}",
+  "ans": "Cada questão errada vira uma {y:revisão} certeira.",
+  "cards": [
+   {
+    "lab": "01 · assunto",
+    "w": "o tema",
+    "d": "matéria e tópico da questão"
+   },
+   {
+    "lab": "02 · motivo",
+    "w": "por que errou",
+    "d": "teoria, atenção ou pegadinha?"
+   },
+   {
+    "lab": "03 · correção",
+    "w": "a regra certa",
+    "d": "explicada com suas palavras"
+   },
+   {
+    "lab": "04 · revisão",
+    "w": "releia",
+    "d": "antes de simulados e na véspera"
+   }
+  ],
+  "regra": "Não copie a questão inteira. Anote só o ponto que fez você errar.",
+  "peg_titulo": "Macete :)",
+  "peg": "Use uma cor para cada<br>motivo de erro."
+ },
+ {
+  "s": "INFO",
+  "topo": "Informática · resumo",
+  "hook": "SMTP, POP3 ou {y:IMAP}?",
+  "ans": "Um protocolo {y:envia} e os outros dois recebem.",
+  "cards": [
+   {
+    "lab": "01 · envio",
+    "w": "SMTP",
+    "d": "Cuida do envio das mensagens.",
+    "e": "[[Sua Mensagem Tá Partindo]]"
+   },
+   {
+    "lab": "02 · recebimento",
+    "w": "POP3",
+    "d": "Baixa as mensagens para o aparelho.",
+    "e": "Ficam salvas [[no seu PC]]."
+   },
+   {
+    "lab": "03 · recebimento",
+    "w": "IMAP",
+    "d": "Mantém no servidor e sincroniza.",
+    "e": "Lida no celular = [[lida no PC]]."
+   },
+   {
+    "lab": "04 · navegador",
+    "w": "Webmail",
+    "d": "Acesso pelo site, via HTTP/HTTPS.",
+    "e": "E-mail aberto [[no navegador]]."
+   }
+  ],
+  "regra": "SMTP envia. POP3 e IMAP recebem.",
+  "peg": "POP3 e IMAP não enviam e-mail. Se a questão disser isso, está errada."
+ }
+]
