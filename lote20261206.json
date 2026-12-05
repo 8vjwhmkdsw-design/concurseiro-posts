@@ -1,0 +1,90 @@
+[
+ {
+  "s": "NEWS",
+  "hook": "Defensoria do DF: inscrições {y:abertas}",
+  "stat": [
+   "707",
+   "vagas: 7 imediatas<br>+ 700 cadastro reserva"
+  ],
+  "ans": "Analista de {y:nível superior}, inicial de **R$ 11.514,95**.",
+  "cards": [
+   {
+    "lab": "inscrições até",
+    "w": "07/01/2027",
+    "d": "taxa de R$ 110,00"
+   },
+   {
+    "lab": "provas em",
+    "w": "21/02/2027",
+    "d": "objetiva e discursiva"
+   }
+  ],
+  "peg": "Áreas: Direito, Contabilidade e Informática. Confira a formação exigida na sua área.",
+  "fonte": "Fonte: edital DPDF 2026, banca Instituto ACCESS. Confira sempre o edital oficial."
+ },
+ {
+  "s": "DICA",
+  "hook": "Troque o cronograma pelo {y:ciclo de estudos}",
+  "ans": "Estude em {y:sequência}, sem prender matéria a dia da semana.",
+  "cards": [
+   {
+    "lab": "passo 1",
+    "w": "Liste",
+    "d": "todas as matérias do edital"
+   },
+   {
+    "lab": "passo 2",
+    "w": "Pese",
+    "d": "mais horas para peso e dificuldade"
+   },
+   {
+    "lab": "passo 3",
+    "w": "Siga",
+    "d": "uma matéria depois da outra"
+   },
+   {
+    "lab": "passo 4",
+    "w": "Recomece",
+    "d": "fechou o ciclo? volte ao início"
+   }
+  ],
+  "regra": "Perdeu um dia? Sem culpa: continue de onde parou.",
+  "peg_titulo": "Macete :)",
+  "peg": "Anote as horas de cada<br>matéria e risque ao cumprir."
+ },
+ {
+  "s": "PT",
+  "topo": "Português · resumo",
+  "hook": "Quando a crase é {y:proibida}",
+  "ans": "Só existe crase quando há o {y:artigo} “a”.",
+  "cards": [
+   {
+    "lab": "01 · masculino",
+    "w": "a prazo",
+    "d": "Masculino não aceita o artigo “a”.",
+    "e": "Comprou [[a prazo]]."
+   },
+   {
+    "lab": "02 · verbo",
+    "w": "a estudar",
+    "d": "Antes de verbo, o “a” é só preposição.",
+    "e": "Começou [[a estudar]] cedo."
+   },
+   {
+    "lab": "03 · repetidas",
+    "w": "cara a cara",
+    "d": "Entre palavras iguais repetidas.",
+    "e": "Ficaram [[cara a cara]]."
+   },
+   {
+    "lab": "04 · plural",
+    "w": "a festas",
+    "d": "“a” sem s antes de palavra no plural.",
+    "e": "Não vou [[a festas]]."
+   }
+  ],
+  "regra": "Crase é a junção da preposição “a” com o artigo “a”.",
+  "peg_titulo": "Macete :)",
+  "peg": "Troque por masculino:<br>virou “ao”? Tem crase.<br>Vou à praia → ao clube."
+ }
+]
