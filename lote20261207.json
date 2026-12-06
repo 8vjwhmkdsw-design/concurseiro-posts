@@ -1,0 +1,90 @@
+[
+ {
+  "s": "NEWS",
+  "hook": "Ministério da Saúde: inscrições até {y:14/12}",
+  "stat": [
+   "300",
+   "vagas imediatas<br>+ 459 cadastro reserva"
+  ],
+  "ans": "Seleção {y:temporária} de nível superior: **R$ 4.740,51 a R$ 10.354,29**.",
+  "cards": [
+   {
+    "lab": "inscrições até",
+    "w": "14/12/2026",
+    "d": "taxa de R$ 60,00"
+   },
+   {
+    "lab": "prova em",
+    "w": "17/01/2027",
+    "d": "prova objetiva, à tarde"
+   }
+  ],
+  "peg": "Contrato de 1 ano, prorrogável. Técnico Administrativo aceita qualquer graduação.",
+  "fonte": "Fonte: edital Ministério da Saúde 2026, banca Instituto Avalia. Confira sempre o edital oficial."
+ },
+ {
+  "s": "DICA",
+  "hook": "Técnica {y:Pomodoro} para render mais",
+  "ans": "Foco total em blocos curtos, com {y:pausas} programadas.",
+  "cards": [
+   {
+    "lab": "passo 1",
+    "w": "25 min",
+    "d": "foco total em uma tarefa"
+   },
+   {
+    "lab": "passo 2",
+    "w": "5 min",
+    "d": "pausa curta: levante, beba água"
+   },
+   {
+    "lab": "passo 3",
+    "w": "repita 4x",
+    "d": "cada bloco é um pomodoro"
+   },
+   {
+    "lab": "passo 4",
+    "w": "15 a 30 min",
+    "d": "pausa longa depois do 4º"
+   }
+  ],
+  "regra": "Nos 25 minutos: celular longe e uma matéria só.",
+  "peg_titulo": "Macete :)",
+  "peg": "Conte quantos pomodoros<br>fez no dia e tente<br>bater a meta amanhã."
+ },
+ {
+  "s": "RLM",
+  "topo": "Raciocínio Lógico · resumo",
+  "hook": "Equivalências do {y:Se P, então Q}",
+  "ans": "Duas formas {y:equivalentes} e a negação, com exemplo.",
+  "cards": [
+   {
+    "lab": "01 · original",
+    "w": "Se P, então Q",
+    "d": "A frase dada pela banca.",
+    "e": "[[Se chove]], a rua molha."
+   },
+   {
+    "lab": "02 · equivale",
+    "w": "troca e nega",
+    "d": "Contrapositiva: Se ~Q, então ~P.",
+    "e": "Se a rua não molha, [[não chove]]."
+   },
+   {
+    "lab": "03 · equivale",
+    "w": "~P ou Q",
+    "d": "Nega a 1ª, usa “ou”, mantém a 2ª.",
+    "e": "[[Não chove ou]] a rua molha."
+   },
+   {
+    "lab": "04 · negação",
+    "w": "P e ~Q",
+    "d": "Mantém a 1ª, usa “e”, nega a 2ª.",
+    "e": "Chove [[e a rua não molha]]."
+   }
+  ],
+  "regra": "Só trocar a ordem (“Se Q, então P”) NÃO vale. Para equivaler, troque e negue as duas.",
+  "peg_titulo": "Macete :)",
+  "peg": "Negação = MA-NE:<br>MAntém a 1ª, troca por E,<br>NEga a 2ª."
+ }
+]

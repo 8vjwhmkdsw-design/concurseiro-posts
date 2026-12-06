@@ -24,5 +24,12 @@
 - Linha do IBGE Recenseador: não usada em 06/12 — próxima: 19h de 08/12/2026
 - Rodízio de matérias (19h): próxima matéria: RLM
 
+## Lote 20261207 (07/12/2026)
+- NEWS (7h30): Ministério da Saúde — seleção temporária (contrato de 1 ano), 300 vagas + 459 CR, nível superior, R$ 4.740,51 a R$ 10.354,29, inscrições até 14/12/2026, taxa R$ 60, prova 17/01/2027, Instituto Avalia
+- DICA (12h30): técnica Pomodoro (25 min foco, 5 min pausa, pausa longa de 15–30 min após 4 blocos)
+- RLM (19h): equivalências do "Se P, então Q" — contrapositiva (Se ~Q, então ~P), ~P ou Q, negação P e ~Q (macete MA-NE), recíproca não equivale
+- Linha do IBGE Recenseador: não usada em 07/12 — próxima: 19h de 08/12/2026
+- Rodízio de matérias (19h): próxima matéria: DIR
+
 ## Posts anteriores do perfil (IBGE)
 - Dicas IBGE Recenseador: Censo Agro conta estabelecimentos; Censo Agro 1990; quem supervisiona (ACS); nome no endereço; produtor sem área; censo × senso; vírgula sujeito-verbo; regra de três inversa
