@@ -31,5 +31,12 @@
 - Linha do IBGE Recenseador: não usada em 07/12 — próxima: 19h de 08/12/2026
 - Rodízio de matérias (19h): próxima matéria: DIR
 
+## Lote 20261208 (08/12/2026)
+- NEWS (7h30): PC AC (Polícia Civil do Acre) — 139 vagas de nível superior, R$ 6.342,07 a R$ 19.505,66, inscrições 11/11 a 14/12/2026 (pagamento até 15/12), taxa R$ 105 (Delegado R$ 133), provas objetiva e discursiva 24/01/2027, IDECAN
+- DICA (12h30): gestão do tempo na prova — conta tempo ÷ questões, fáceis antes, pular e voltar, reservar tempo para o cartão-resposta
+- DIR (19h): remédios constitucionais — HC (LXVIII), MS (LXIX, residual), MI (LXXI), HD (LXXII); HC e HD gratuitos (LXXVII); macete corpus = corpo, data = dados
+- Linha do IBGE Recenseador ("material completo no link da bio") usada no post de 19h de 08/12/2026 — próxima: 19h de 11/12/2026
+- Rodízio de matérias (19h): próxima matéria: INFO
+
 ## Posts anteriores do perfil (IBGE)
 - Dicas IBGE Recenseador: Censo Agro conta estabelecimentos; Censo Agro 1990; quem supervisiona (ACS); nome no endereço; produtor sem área; censo × senso; vírgula sujeito-verbo; regra de três inversa

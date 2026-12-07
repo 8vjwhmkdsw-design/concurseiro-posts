@@ -1,0 +1,90 @@
+[
+ {
+  "s": "NEWS",
+  "hook": "PC AC: inscrições até {y:14/12}",
+  "stat": [
+   "139",
+   "vagas de<br>nível superior"
+  ],
+  "ans": "Salários de **R$ 6.342,07 a R$ 19.505,66**. Pague a taxa até {y:15/12}.",
+  "cards": [
+   {
+    "lab": "inscrições até",
+    "w": "14/12/2026",
+    "d": "taxa de R$ 105 (Delegado: R$ 133)"
+   },
+   {
+    "lab": "provas em",
+    "w": "24/01/2027",
+    "d": "objetiva e discursiva"
+   }
+  ],
+  "peg": "Investigador (74 vagas) e<br>Papiloscopista (35):<br>qualquer graduação<br>+ CNH AB.",
+  "fonte": "Fonte: Edital nº 001 SEAD/PCAC, de 2026, banca IDECAN. Confira sempre o edital oficial."
+ },
+ {
+  "s": "DICA",
+  "hook": "Como {y:não ficar sem tempo} na prova",
+  "ans": "Divida o tempo {y:antes} de abrir a primeira questão.",
+  "cards": [
+   {
+    "lab": "passo 1",
+    "w": "Faça a conta",
+    "d": "tempo ÷ número de questões"
+   },
+   {
+    "lab": "passo 2",
+    "w": "Fáceis antes",
+    "d": "comece pelo que você domina"
+   },
+   {
+    "lab": "passo 3",
+    "w": "Travou? Pule",
+    "d": "marque e volte no final"
+   },
+   {
+    "lab": "passo 4",
+    "w": "Cartão-resposta",
+    "d": "reserve 20 a 30 min para ele"
+   }
+  ],
+  "regra": "Ex.: 4 horas, 30 min para o cartão-resposta e 70 questões = 3 min por questão.",
+  "peg_titulo": "Macete :)",
+  "peg": "Treine com simulado<br>cronometrado em casa."
+ },
+ {
+  "s": "DIR",
+  "topo": "Direito Constitucional · resumo",
+  "hook": "{y:Remédios} constitucionais",
+  "ans": "Cada um protege um {y:direito} diferente (art. 5º, CF).",
+  "cards": [
+   {
+    "lab": "inciso LXVIII",
+    "w": "Habeas corpus",
+    "d": "Liberdade de locomoção.",
+    "e": "Prisão ilegal? [[HC]]."
+   },
+   {
+    "lab": "inciso LXIX",
+    "w": "Mandado de segurança",
+    "d": "Direito líquido e certo.",
+    "e": "Prova [[documental]] pronta."
+   },
+   {
+    "lab": "inciso LXXI",
+    "w": "Mandado de injunção",
+    "d": "Falta norma regulamentadora.",
+    "e": "Direito [[sem norma]] que o regule."
+   },
+   {
+    "lab": "inciso LXXII",
+    "w": "Habeas data",
+    "d": "Seus dados em bancos públicos.",
+    "e": "Conhecer ou [[retificar]] dados."
+   }
+  ],
+  "regra": "MS é residual: só cabe quando não couber HC nem HD. HC e HD são gratuitos.",
+  "peg_titulo": "Macete :)",
+  "peg": "Corpus = corpo (ir e vir).<br>Data = dados."
+ }
+]
