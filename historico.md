@@ -38,5 +38,12 @@
 - Linha do IBGE Recenseador ("material completo no link da bio") usada no post de 19h de 08/12/2026 — próxima: 19h de 11/12/2026
 - Rodízio de matérias (19h): próxima matéria: INFO
 
+## Lote 20261209 (09/12/2026)
+- NEWS (7h30): PM SP (PMESP) — 2.000 vagas de Aluno-Soldado PM, nível médio, R$ 5.482,51, inscrições prorrogadas até 07/01/2027 (pagamento até 08/01), 100 vagas PcD após retificação, taxa R$ 110, provas objetiva e dissertativa 28/02/2027, 17 a 30 anos, altura 1,55 m (mulheres) / 1,60 m (homens), Vunesp
+- DICA (12h30): técnica Feynman — escolher o tema, explicar com palavras simples, achar as falhas, simplificar
+- INFO (19h): códigos maliciosos — vírus (precisa de hospedeiro), worm (propaga-se sozinho pela rede), cavalo de troia (função maliciosa oculta), ransomware (bloqueia dados e exige resgate); base: Cartilha CERT.br
+- Linha do IBGE Recenseador: não usada em 09/12 — próxima: 19h de 11/12/2026
+- Rodízio de matérias (19h): próxima matéria: PT
+
 ## Posts anteriores do perfil (IBGE)
 - Dicas IBGE Recenseador: Censo Agro conta estabelecimentos; Censo Agro 1990; quem supervisiona (ACS); nome no endereço; produtor sem área; censo × senso; vírgula sujeito-verbo; regra de três inversa

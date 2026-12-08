@@ -1,0 +1,90 @@
+[
+ {
+  "s": "NEWS",
+  "hook": "PM SP: inscrições até {y:7 de janeiro}",
+  "stat": [
+   "2.000",
+   "vagas de<br>Aluno-Soldado"
+  ],
+  "ans": "Nível médio e salário de **R$ 5.482,51**. Agora com {y:100 vagas} para PcD.",
+  "cards": [
+   {
+    "lab": "inscrições até",
+    "w": "07/01/2027",
+    "d": "taxa de R$ 110, paga até 08/01"
+   },
+   {
+    "lab": "provas em",
+    "w": "28/02/2027",
+    "d": "objetiva e dissertativa"
+   }
+  ],
+  "peg": "Idade: de 17 a 30 anos.<br>Altura mínima: 1,55 m<br>(mulheres) e 1,60 m<br>(homens).",
+  "fonte": "Fonte: edital da PMESP retificado em novembro de 2026, banca Vunesp. Confira sempre o edital oficial."
+ },
+ {
+  "s": "DICA",
+  "hook": "Técnica Feynman: aprenda {y:explicando}",
+  "ans": "Se você não consegue {y:explicar}, ainda não entendeu.",
+  "cards": [
+   {
+    "lab": "passo 1",
+    "w": "Escolha o tema",
+    "d": "um assunto do edital"
+   },
+   {
+    "lab": "passo 2",
+    "w": "Explique",
+    "d": "com palavras simples, sem olhar"
+   },
+   {
+    "lab": "passo 3",
+    "w": "Ache as falhas",
+    "d": "travou? volte ao material"
+   },
+   {
+    "lab": "passo 4",
+    "w": "Simplifique",
+    "d": "reescreva mais curto e claro"
+   }
+  ],
+  "regra": "Explique em voz alta ou no papel, como se fosse para alguém que nunca estudou o assunto.",
+  "peg_titulo": "Macete :)",
+  "peg": "Grave um áudio<br>explicando e ouça<br>depois."
+ },
+ {
+  "s": "INFO",
+  "topo": "Informática · resumo",
+  "hook": "Vírus, worm, trojan ou {y:ransomware}?",
+  "ans": "Cada código malicioso tem um {y:jeito} de agir.",
+  "cards": [
+   {
+    "lab": "01 · parasita",
+    "w": "Vírus",
+    "d": "Vira parte de programas e arquivos.",
+    "e": "Só age se o [[hospedeiro]] for executado."
+   },
+   {
+    "lab": "02 · autônomo",
+    "w": "Worm",
+    "d": "Espalha cópias de si pela rede.",
+    "e": "Explora [[vulnerabilidades]] sozinho."
+   },
+   {
+    "lab": "03 · disfarce",
+    "w": "Cavalo de troia",
+    "d": "Parece útil, mas faz algo malicioso.",
+    "e": "Jogo grátis com [[função oculta]]."
+   },
+   {
+    "lab": "04 · sequestro",
+    "w": "Ransomware",
+    "d": "Bloqueia dados, em geral com criptografia.",
+    "e": "Exige [[resgate]] para liberar."
+   }
+  ],
+  "regra": "Vírus precisa de hospedeiro. Worm não: ele se propaga sozinho pela rede.",
+  "peg_titulo": "Macete :)",
+  "peg": "Ransom = resgate.<br>Troia = presente<br>com inimigo dentro."
+ }
+]
