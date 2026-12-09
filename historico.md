@@ -45,5 +45,12 @@
 - Linha do IBGE Recenseador: não usada em 09/12 — próxima: 19h de 11/12/2026
 - Rodízio de matérias (19h): próxima matéria: PT
 
+## Lote 20261210 (10/12/2026)
+- NEWS (7h30): ANPD — contrato com Cebraspe assinado em 01/12/2026, edital previsto para dezembro (TR: 18/12/2026), 50 vagas imediatas + 150 CR de Especialista (nível superior), R$ 17.726,42, provas previstas 18/04/2027 (preliminar), 27 capitais
+- DICA (12h30): grifar o comando da questão — INCORRETA/EXCETO/NÃO, termos absolutos (sempre, nunca, somente), reler o comando antes de marcar
+- PT (19h): mal × mau — mau (adjetivo, oposto de bom), mal (advérbio, oposto de bem), o mal (substantivo), mal (conjunção temporal "assim que"); mau humor × mal-humorado
+- Linha do IBGE Recenseador: não usada em 10/12 — próxima: 19h de 11/12/2026
+- Rodízio de matérias (19h): próxima matéria: RLM
+
 ## Posts anteriores do perfil (IBGE)
 - Dicas IBGE Recenseador: Censo Agro conta estabelecimentos; Censo Agro 1990; quem supervisiona (ACS); nome no endereço; produtor sem área; censo × senso; vírgula sujeito-verbo; regra de três inversa

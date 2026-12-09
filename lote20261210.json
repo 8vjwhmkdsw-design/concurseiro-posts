@@ -1,0 +1,90 @@
+[
+ {
+  "s": "NEWS",
+  "hook": "ANPD: edital previsto para {y:dezembro}",
+  "stat": [
+   "50",
+   "vagas imediatas<br>+ 150 cadastro reserva"
+  ],
+  "ans": "Especialista de nível superior, inicial de **R$ 17.726,42**. Banca: {y:Cebraspe}.",
+  "cards": [
+   {
+    "lab": "contrato assinado",
+    "w": "01/12/2026",
+    "d": "com o Cebraspe"
+   },
+   {
+    "lab": "provas previstas",
+    "w": "18/04/2027",
+    "d": "objetiva e discursiva"
+   }
+  ],
+  "peg": "Cronograma preliminar:<br>as datas podem mudar.<br>Provas nas 27 capitais.",
+  "fonte": "Fonte: ANPD (gov.br, 01/12/2026) e termo de referência do concurso. Confira sempre o edital oficial."
+ },
+ {
+  "s": "DICA",
+  "hook": "Grife o {y:comando} da questão",
+  "ans": "Muita gente sabe a matéria e erra por {y:ler rápido}.",
+  "cards": [
+   {
+    "lab": "passo 1",
+    "w": "Comando",
+    "d": "veja o que a questão pede"
+   },
+   {
+    "lab": "passo 2",
+    "w": "Grife",
+    "d": "INCORRETA, EXCETO e NÃO"
+   },
+   {
+    "lab": "passo 3",
+    "w": "Absolutos",
+    "d": "sempre, nunca e somente"
+   },
+   {
+    "lab": "passo 4",
+    "w": "Confira",
+    "d": "releia o comando antes de marcar"
+   }
+  ],
+  "regra": "Antes de marcar, pergunte: a questão pede a certa ou a errada?",
+  "peg_titulo": "Macete :)",
+  "peg": "Circule INCORRETA<br>ou EXCETO assim<br>que ler."
+ },
+ {
+  "s": "PT",
+  "topo": "Português · resumo",
+  "hook": "Mal ou {y:mau}? Sem confusão.",
+  "ans": "Troque pelo {y:oposto}: bom ou bem?",
+  "cards": [
+   {
+    "lab": "01 · oposto de bom",
+    "w": "mau",
+    "d": "Adjetivo: qualifica o substantivo.",
+    "e": "Ele é um [[mau]] aluno."
+   },
+   {
+    "lab": "02 · oposto de bem",
+    "w": "mal",
+    "d": "Advérbio: modifica o verbo.",
+    "e": "Dormi [[mal]] ontem."
+   },
+   {
+    "lab": "03 · substantivo",
+    "w": "o mal",
+    "d": "Vem com artigo: o, um.",
+    "e": "Cortou [[o mal]] pela raiz."
+   },
+   {
+    "lab": "04 · tempo",
+    "w": "mal",
+    "d": "Conjunção: “assim que”.",
+    "e": "[[Mal]] chegou, já saiu."
+   }
+  ],
+  "regra": "Mau humor (bom humor), mas <span style=\"white-space:nowrap\">mal-humorado</span> (<span style=\"white-space:nowrap\">bem-humorado</span>).",
+  "peg_titulo": "Macete :)",
+  "peg": "Mau ↔ bom<br>Mal ↔ bem<br>Troque e veja qual cabe!"
+ }
+]
