@@ -52,5 +52,12 @@
 - Linha do IBGE Recenseador: não usada em 10/12 — próxima: 19h de 11/12/2026
 - Rodízio de matérias (19h): próxima matéria: RLM
 
+## Lote 20261211 (11/12/2026)
+- NEWS (7h30): CETESB — 107 vagas + CR (84 superior, 23 médio/técnico), R$ 5.614,38 a R$ 12.023,52, inscrições 12/11 a 14/12/2026 (pagamento até 15/12), taxa R$ 60 (médio/técnico) e R$ 90 (superior), prova objetiva 21/02/2027 em 10 cidades de SP, redação no superior, FCC
+- DICA (12h30): simulado como no dia da prova — cronometrar, sem consulta, preencher o cartão-resposta no tempo, corrigir e levar erros ao caderno de erros
+- RLM (19h): negação de "e" e "ou" (Leis de De Morgan) — ~(P e Q) = ~P ou ~Q; ~(P ou Q) = ~P e ~Q; pegadinha: "Não estudo e não trabalho" não nega "Estudo e trabalho"
+- Linha do IBGE Recenseador ("material completo no link da bio") usada no post de 19h de 11/12/2026 — próxima: 19h de 14/12/2026
+- Rodízio de matérias (19h): próxima matéria: DIR
+
 ## Posts anteriores do perfil (IBGE)
 - Dicas IBGE Recenseador: Censo Agro conta estabelecimentos; Censo Agro 1990; quem supervisiona (ACS); nome no endereço; produtor sem área; censo × senso; vírgula sujeito-verbo; regra de três inversa

@@ -1,0 +1,89 @@
+[
+ {
+  "s": "NEWS",
+  "hook": "CETESB: últimos dias de {y:inscrição}",
+  "stat": [
+   "107",
+   "vagas + cadastro reserva<br>médio, técnico e superior"
+  ],
+  "ans": "Salários de **R$ 5.614,38** a **R$ 12.023,52**. Banca: {y:FCC}.",
+  "cards": [
+   {
+    "lab": "inscrições até",
+    "w": "14/12/2026",
+    "d": "taxa paga até 15/12"
+   },
+   {
+    "lab": "prova objetiva",
+    "w": "21/02/2027",
+    "d": "em 10 cidades de SP"
+   }
+  ],
+  "peg": "Taxa: R$ 60 (médio e técnico)<br>e R$ 90 (superior).<br>Superior tem redação.",
+  "fonte": "Fonte: editais nº 01 e 02/2026 da CETESB (FCC) e Governo de SP (SEMIL). Confira sempre o edital oficial."
+ },
+ {
+  "s": "DICA",
+  "hook": "Simulado: treine como no {y:dia da prova}",
+  "ans": "Simulado bom treina tempo, foco e {y:resistência}.",
+  "cards": [
+   {
+    "lab": "passo 1",
+    "w": "Cronometre",
+    "d": "use o tempo real da prova"
+   },
+   {
+    "lab": "passo 2",
+    "w": "Sem consulta",
+    "d": "livro e celular longe"
+   },
+   {
+    "lab": "passo 3",
+    "w": "Preencha",
+    "d": "o cartão-resposta dentro do tempo"
+   },
+   {
+    "lab": "passo 4",
+    "w": "Corrija",
+    "d": "leve os erros ao caderno de erros"
+   }
+  ],
+  "regra": "O simulado vale pela correção: entenda cada erro antes de fazer o próximo.",
+  "peg_titulo": "Macete :)",
+  "peg": "Se der, faça no<br>mesmo horário<br>da prova real."
+ },
+ {
+  "s": "RLM",
+  "topo": "Raciocínio Lógico · resumo",
+  "hook": "Como negar o {y:E} e o {y:OU}?",
+  "ans": "Negue as duas partes e {y:troque} o conectivo.",
+  "cards": [
+   {
+    "lab": "01 · frase com “e”",
+    "w": "P e Q",
+    "d": "Verdadeira só se as duas forem.",
+    "e": "Estudo [[e]] trabalho."
+   },
+   {
+    "lab": "02 · negação",
+    "w": "~P ou ~Q",
+    "d": "Nega as duas e troca por “ou”.",
+    "e": "Não estudo [[ou]] não trabalho."
+   },
+   {
+    "lab": "03 · frase com “ou”",
+    "w": "P ou Q",
+    "d": "Basta uma ser verdadeira.",
+    "e": "Leio [[ou]] escrevo."
+   },
+   {
+    "lab": "04 · negação",
+    "w": "~P e ~Q",
+    "d": "Nega as duas e troca por “e”.",
+    "e": "Não leio [[e]] não escrevo."
+   }
+  ],
+  "regra": "Leis de De Morgan: o “e” vira “ou” e o “ou” vira “e”, sempre negando as duas partes.",
+  "peg": "“Não estudo e não trabalho” NÃO é a negação de “Estudo e trabalho”."
+ }
+]
