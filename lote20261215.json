@@ -1,0 +1,89 @@
+[
+ {
+  "s": "NEWS",
+  "hook": "Banco Central: edital previsto até {y:30/12}",
+  "stat": [
+   "170",
+   "vagas<br>autorizadas"
+  ],
+  "ans": "Banca {y:FGV} para Auditor e Técnico. Provas nas 27 capitais.",
+  "cards": [
+   {
+    "lab": "Auditor",
+    "w": "100 vagas",
+    "d": "inicial de R$ 20.000,00"
+   },
+   {
+    "lab": "Técnico",
+    "w": "50 vagas",
+    "d": "inicial de R$ 8.300,00"
+   }
+  ],
+  "peg": "Há ainda 20 vagas de<br>Procurador (R$ 27.264,30).<br>30/12 é a previsão<br>informada pelo Bacen.",
+  "fonte": "Fonte: Portaria MGI nº 5.508/2026 e informações do Banco Central. Confira sempre o edital oficial."
+ },
+ {
+  "s": "DICA",
+  "hook": "Flashcards que {y:funcionam} de verdade",
+  "ans": "O segredo é tentar {y:lembrar} antes de virar o cartão.",
+  "cards": [
+   {
+    "lab": "passo 1",
+    "w": "1 pergunta",
+    "d": "um conceito por cartão"
+   },
+   {
+    "lab": "passo 2",
+    "w": "Verso curto",
+    "d": "resposta em poucas palavras"
+   },
+   {
+    "lab": "passo 3",
+    "w": "Responda",
+    "d": "em voz alta, antes de virar"
+   },
+   {
+    "lab": "passo 4",
+    "w": "Separe erros",
+    "d": "revise mais vezes o que errou"
+   }
+  ],
+  "regra": "Escreva com suas palavras. Cartão com textão vira releitura, não revisão.",
+  "peg_titulo": "Macete :)",
+  "peg": "Leve os cartões<br>e revise na fila<br>ou no ônibus."
+ },
+ {
+  "s": "DIR",
+  "topo": "Direito Penal · resumo",
+  "hook": "As 4 {y:excludentes} de ilicitude",
+  "ans": "Pelo **art. 23** do Código Penal, nesses casos {y:não há crime}.",
+  "cards": [
+   {
+    "lab": "01 · estado de necessidade",
+    "w": "perigo atual",
+    "d": "Salva direito seu ou alheio de perigo que não provocou.",
+    "e": "Quebrar a janela para fugir do [[incêndio]]."
+   },
+   {
+    "lab": "02 · legítima defesa",
+    "w": "agressão",
+    "d": "Repele injusta agressão, atual ou iminente, com moderação.",
+    "e": "Defender [[outra pessoa]] de um ataque."
+   },
+   {
+    "lab": "03 · estrito cumprimento",
+    "w": "dever legal",
+    "d": "Faz o que a lei obriga.",
+    "e": "Policial [[deve]] prender em flagrante."
+   },
+   {
+    "lab": "04 · exercício regular",
+    "w": "direito",
+    "d": "Age dentro do que a lei permite.",
+    "e": "Qualquer pessoa [[pode]] prender em flagrante."
+   }
+  ],
+  "regra": "Em qualquer caso, o agente responde pelo excesso, doloso ou culposo (art. 23, parágrafo único).",
+  "peg": "Estado de necessidade:<br>perigo ATUAL.<br>Legítima defesa: agressão<br>ATUAL ou IMINENTE."
+ }
+]

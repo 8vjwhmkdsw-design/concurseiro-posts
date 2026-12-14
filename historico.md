@@ -59,5 +59,13 @@
 - Linha do IBGE Recenseador ("material completo no link da bio") usada no post de 19h de 11/12/2026 — próxima: 19h de 14/12/2026
 - Rodízio de matérias (19h): próxima matéria: DIR
 
+## Lote 20261215 (15/12/2026)
+- Sem posts em 12, 13 e 14/12/2026 (não houve execução nesses dias)
+- NEWS (7h30): Banco Central (Bacen) — 170 vagas autorizadas (Portaria MGI nº 5.508/2026): Auditor 100 (R$ 20.000,00), Técnico 50 (R$ 8.300,00), Procurador 20 (R$ 27.264,30); FGV contratada (18/11/2026) para Auditor e Técnico; edital previsto até 30/12/2026 (informação do Bacen); provas nas 27 capitais
+- DICA (12h30): flashcards — 1 pergunta por cartão, verso curto, responder antes de virar (recordação ativa), separar os erros; escrever com as próprias palavras
+- DIR (19h): Direito Penal — excludentes de ilicitude do art. 23 do CP (estado de necessidade: perigo atual; legítima defesa: agressão atual ou iminente; estrito cumprimento de dever legal; exercício regular de direito); flagrante obrigatório (policial deve) × facultativo (qualquer pessoa pode), art. 301 do CPP; excesso doloso ou culposo (art. 23, parágrafo único)
+- Linha do IBGE Recenseador ("material completo no link da bio") usada no post de 19h de 15/12/2026 — próxima: 19h de 18/12/2026
+- Rodízio de matérias (19h): próxima matéria: INFO
+
 ## Posts anteriores do perfil (IBGE)
 - Dicas IBGE Recenseador: Censo Agro conta estabelecimentos; Censo Agro 1990; quem supervisiona (ACS); nome no endereço; produtor sem área; censo × senso; vírgula sujeito-verbo; regra de três inversa
