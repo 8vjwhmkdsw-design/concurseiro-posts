@@ -71,6 +71,8 @@ Motivo: posts genéricos tiveram alcance médio de 32 e zero comentários; os po
 - MAT (19h, carrossel): questão do dia de porcentagem — recenseador com 240 estabelecimentos, visitou 30%, faltam 168 (letra D); distrator A = 72 (já visitados); atalho 0,7 × 240
 - Menção ao material (simulados) usada na legenda de 15/12 — próxima: 17/12
 - Próximo rodízio da questão do dia (12h30): PT → CT → MAT; próxima: PT
+- Rodízio das 19h: RESUMO (PT ou MAT) ↔ IBGE (serviço ou curiosidade); próxima: RESUMO. Às segundas, 19h = CONTAGEM (primeira: 21/12/2026)
+- Métricas da semana: primeira leitura na segunda 21/12/2026
 
 ## Posts anteriores do perfil (IBGE)
 - Dicas IBGE Recenseador: Censo Agro conta estabelecimentos; Censo Agro 1990; quem supervisiona (ACS); nome no endereço; produtor sem área; censo × senso; vírgula sujeito-verbo; regra de três inversa
