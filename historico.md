@@ -68,10 +68,12 @@
 Motivo: posts genéricos tiveram alcance médio de 32 e zero comentários; os posts sobre IBGE/material tiveram alcance 2 a 4 vezes maior.
 
 ## Lote 20261215b (15/12/2026)
-- MAT (19h, carrossel): questão do dia de porcentagem — recenseador com 240 estabelecimentos, visitou 30%, faltam 168 (letra D); distrator A = 72 (já visitados); atalho 0,7 × 240
+- MAT (18h, carrossel; horário mudado de 19h para 18h): questão do dia de porcentagem — recenseador com 240 estabelecimentos, visitou 30%, faltam 168 (letra D); distrator A = 72 (já visitados); atalho 0,7 × 240
+- Imagens refeitas no NOVO VISUAL "folha de prova" (gerador v2) em posts20261215c/ (lote20261215c.json); posts20261215b/ ficou só como registro do visual antigo
 - Menção ao material (simulados) usada na legenda de 15/12 — próxima: 17/12
-- Próximo rodízio da questão do dia (12h30): PT → CT → MAT; próxima: PT
-- Rodízio das 19h: RESUMO (PT ou MAT) ↔ IBGE (serviço ou curiosidade); próxima: RESUMO. Às segundas, 19h = CONTAGEM (primeira: 21/12/2026)
+- Horários do feed desde 15/12/2026: 12h e 18h
+- Próximo rodízio da questão do dia (12h): PT → CT → MAT; próxima: PT
+- Rodízio das 18h: RESUMO (PT ou MAT) ↔ IBGE (serviço ou curiosidade); próxima: RESUMO. Às segundas, 18h = CONTAGEM (primeira: 21/12/2026)
 - Métricas da semana: primeira leitura na segunda 21/12/2026
 
 ## Posts anteriores do perfil (IBGE)

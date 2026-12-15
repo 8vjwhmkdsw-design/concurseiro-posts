@@ -1,10 +1,11 @@
-"""Gerador de posts @concurseiroemateriais — modelo "caderno" (folha pautada + quadros desenhados à mão).
-Uso: python3 gerar.py lote.json pasta_saida/
+"""Gerador de posts @concurseiroemateriais — modelo "folha de prova" (v2, desde 15/12/2026).
+Fundo creme liso, títulos grandes (Bricolage Grotesque), texto em Inter, questão em folha branca
+com bolinhas de cartão-resposta e nota de "caneta vermelha" (Caveat) para pegadinhas.
+Uso: python3 gerador/gerar.py lote.json pasta_saida/
+O modelo antigo ("caderno") continua em gerador/gerar_caderno.py.
 """
 import re, asyncio, os, sys, json
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, HERE)
-from icons import svg
 from playwright.async_api import async_playwright
 
 OUT = os.path.abspath(sys.argv[2]) if len(sys.argv) > 2 else os.path.join(HERE, 'out')
@@ -12,154 +13,152 @@ os.makedirs(OUT, exist_ok=True)
 FK = os.path.join(HERE, 'fonts') + '/'
 D = json.load(open(sys.argv[1], encoding='utf-8'))
 
-# categoria: (cor principal, cor clara da etiqueta, nome no cabeçalho)
+# categoria: (cor principal, cor clara, nome no selo)
 COL = {
-    'PT':   ('#2449b8', '#dbe6fb', 'Português'),
-    'RLM':  ('#c95a12', '#fde3cf', 'Raciocínio Lógico'),
-    'DIR':  ('#1f7a4c', '#d6efe1', 'Direito'),
-    'DICA': ('#5b3fc4', '#e5defb', 'Dica de estudo'),
-    'NEWS': ('#c0264f', '#fbd9e3', 'Notícia de concurso'),
-    'INFO': ('#0f7f95', '#d3eef3', 'Informática'),
-    'MAT':  ('#c95a12', '#fde3cf', 'Matemática'),
-    'CT':   ('#1f7a4c', '#d6efe1', 'Conhecimentos Técnicos'),
-    'IBGE': ('#0f7f95', '#d3eef3', 'IBGE Recenseador'),
+    'PT':   ('#2f5bd3', '#e1e9fc', 'Português'),
+    'MAT':  ('#d9581a', '#fde6d8', 'Matemática'),
+    'CT':   ('#1d7a4f', '#dcf0e4', 'Conhecimentos Técnicos'),
+    'IBGE': ('#0e7c86', '#d6eff1', 'IBGE Recenseador'),
+    'RLM':  ('#d9581a', '#fde6d8', 'Raciocínio Lógico'),
+    'DIR':  ('#1d7a4f', '#dcf0e4', 'Direito'),
+    'DICA': ('#6a4bd1', '#e9e3fb', 'Dica de estudo'),
+    'NEWS': ('#c62f4f', '#fbdfe6', 'Notícia'),
+    'INFO': ('#0e7c86', '#d6eff1', 'Informática'),
 }
 
-def star(s, c):
-    return (f'<svg width="{s}" height="{s}" viewBox="0 0 40 40"><path d="M20 4 L24 15 L36 15.5 L26.5 23 L30 35 L20 28 '
-            f'L10 35 L13.5 23 L4 15.5 L16 15 Z" fill="none" stroke="{c}" stroke-width="2.6" stroke-linejoin="round"/></svg>')
-
-def dash(c):
-    return (f'<svg width="70" height="60" viewBox="0 0 70 60"><path d="M10 40 L34 10 M28 46 L60 30 M30 56 L62 54" '
-            f'stroke="{c}" stroke-width="5" stroke-linecap="round" fill="none"/></svg>')
-
-def md(s, ring=False):
-    """**negrito**, {y:marca-texto}, [[destaque azul]]; em `ring=True`, {y:} vira círculo vermelho."""
+def md(s, sub=False):
+    """**negrito**, [[destaque]], {y:palavra} (no subtítulo vira cor; no resto, marca-texto)."""
     s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
     s = re.sub(r'\[\[(.+?)\]\]', r'<u>\1</u>', s)
-    s = re.sub(r'\{y:(.+?)\}', r'<span class="ring">\1</span>' if ring else r'<span class="hl">\1</span>', s)
+    s = re.sub(r'\{y:(.+?)\}', r'<span class="k">\1</span>' if sub else r'<mark>\1</mark>', s)
     return s
 
 def hook(s):
-    return re.sub(r'\{y:(.+?)\}', r'<em class="hl">\1</em>', s)
+    return re.sub(r'\{y:(.+?)\}', r'<em>\1</em>', s)
 
-RADII = ['22px 30px 26px 34px / 30px 22px 34px 26px', '30px 22px 34px 24px / 24px 32px 22px 30px',
-         '26px 34px 22px 30px / 32px 24px 30px 22px', '34px 24px 30px 22px / 22px 30px 26px 34px']
-ROT = [-0.6, 0.5, 0.4, -0.5]
+OK = ('<svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#1d7a4f"/>'
+      '<path d="M11 21 L17.5 27 L29 14" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+NO = ('<svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#c9302c"/>'
+      '<path d="M13 13 L27 27 M27 13 L13 27" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/></svg>')
 
 CSS = """
-@font-face{font-family:Mali;font-weight:700;src:url(FK/mali-latin-700-normal.woff2)}
-@font-face{font-family:Mali;font-weight:700;src:url(FK/mali-latin-ext-700-normal.woff2);unicode-range:U+0100-024F}
-@font-face{font-family:PH;src:url(FK/patrick-hand-latin-400-normal.woff2)}
-@font-face{font-family:PH;src:url(FK/patrick-hand-latin-ext-400-normal.woff2);unicode-range:U+0100-024F}
-@font-face{font-family:Cav;font-weight:400;src:url(FK/caveat-latin-400-normal.woff2)}
+@font-face{font-family:BG;font-weight:800;src:url(FK/bricolage-grotesque-latin-800-normal.woff2)}
+@font-face{font-family:BG;font-weight:800;src:url(FK/bricolage-grotesque-latin-ext-800-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:BG;font-weight:700;src:url(FK/bricolage-grotesque-latin-700-normal.woff2)}
+@font-face{font-family:IN;font-weight:400;src:url(FK/inter-latin-400-normal.woff2)}
+@font-face{font-family:IN;font-weight:600;src:url(FK/inter-latin-600-normal.woff2)}
+@font-face{font-family:IN;font-weight:700;src:url(FK/inter-latin-700-normal.woff2)}
+@font-face{font-family:IN;font-weight:800;src:url(FK/inter-latin-800-normal.woff2)}
+@font-face{font-family:IN;font-weight:400;src:url(FK/inter-latin-ext-400-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:IN;font-weight:700;src:url(FK/inter-latin-ext-700-normal.woff2);unicode-range:U+0100-024F}
 @font-face{font-family:Cav;font-weight:700;src:url(FK/caveat-latin-700-normal.woff2)}
-@font-face{font-family:Brush;src:url(FK/caveat-brush-latin-400-normal.woff2)}
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:1080px;height:1350px;overflow:hidden;position:relative;background:#cdbfa8;
- background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .28  0 0 0 0 .2  0 0 0 .18 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
-.page{position:absolute;left:50px;top:46px;width:980px;height:1222px;transform:rotate(-0.8deg);background-color:#fdfcf7;
- background-image:linear-gradient(90deg,transparent 84px,#ec9a9a 84px,#ec9a9a 86px,transparent 86px),repeating-linear-gradient(transparent 0 46px,#d3dff0 46px 48px);
- box-shadow:0 2px 3px rgba(0,0,0,.12),0 24px 40px -12px rgba(60,40,10,.45);color:#1b1d27;font-family:PH}
-#c{padding:34px 44px 0 116px}
-.tape{position:absolute;width:190px;height:50px;background:rgba(238,214,150,.78);top:-18px;box-shadow:0 1px 2px rgba(0,0,0,.08)}
-.date{font-family:Cav;font-size:34px;color:#7a86b8;text-align:right}
-.tt{position:relative;margin-top:6px}
-.bulb{position:absolute;left:-104px;top:4px;transform:rotate(-10deg)}
-.dash{position:absolute;right:-10px;top:-6px}
-h1{font-family:Mali;font-weight:700;font-size:86px;line-height:1.06;letter-spacing:-1px;padding-right:40px}
-h1 em{font-style:normal;color:var(--c);white-space:nowrap}
-.hl{position:relative;z-index:0}
-.hl:before{content:"";position:absolute;z-index:-1;left:-10px;right:-12px;top:42%;bottom:2%;background:#ffd94a;opacity:.85;transform:rotate(-1.5deg) skewX(-8deg);border-radius:4px 14px 5px 12px}
-.sub{font-size:36px;line-height:1.3;margin-top:14px;color:#2a2d3a}
-.sub b{color:#1b1d27}
-.ring{position:relative;white-space:nowrap}
-.ring:after{content:"";position:absolute;left:-6px;right:-8px;top:-4px;bottom:-6px;border:3.5px solid #d23b3b;border-radius:52% 48% 50% 46%/60% 55% 48% 50%;transform:rotate(-3deg)}
-.stat{display:flex;align-items:baseline;gap:20px;margin-top:10px}
-.stat b{font-family:Mali;font-weight:700;font-size:130px;line-height:1;color:var(--c)}
-.stat span{font-size:38px;line-height:1.15}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:26px 24px;margin-top:30px}
+body{width:1080px;height:1350px;overflow:hidden;position:relative;background:#f4eee2;font-family:IN;color:#15201b}
+body:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .3  0 0 0 0 .2  0 0 0 .10 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.blob{position:absolute;right:-190px;top:-230px;width:600px;height:600px;border-radius:50%;background:var(--c);opacity:.10}
+.blob2{position:absolute;left:-190px;bottom:-250px;width:420px;height:420px;border-radius:50%;background:#ffcf3d;opacity:.22}
+.frame{position:absolute;left:68px;right:68px;top:58px;bottom:134px}
+header{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.pill{background:var(--c);color:#fff;font-weight:700;font-size:23px;letter-spacing:.07em;text-transform:uppercase;padding:11px 22px;border-radius:999px;white-space:nowrap}
+.tag{font-size:23px;font-weight:600;color:#5d6862;text-align:right}
+#c{margin-top:44px}
+h1{font-family:BG;font-weight:800;font-size:88px;line-height:1.0;letter-spacing:-.035em}
+h1 em{font-style:normal;color:var(--c);background:linear-gradient(transparent 64%,#ffcf3d 64%,#ffcf3d 93%,transparent 93%);padding:0 .05em;white-space:nowrap}
+.sub{font-size:34px;line-height:1.36;margin-top:24px;color:#3b4641}
+.sub b{color:#15201b;font-weight:700}
+.k{font-weight:700;color:var(--c)}
+mark{background:linear-gradient(transparent 55%,#ffe27a 55%);color:inherit;padding:0 2px}
+.stat{display:flex;align-items:flex-end;gap:24px;margin-top:30px}
+.stat b{font-family:BG;font-weight:800;font-size:170px;line-height:.82;color:var(--c);letter-spacing:-.045em}
+.stat span{font-size:34px;line-height:1.2;font-weight:600;padding-bottom:8px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:36px}
 .grid.one{grid-template-columns:1fr}
-.card{border:3.5px solid var(--c);background:rgba(255,255,255,.55);padding:16px 22px 20px}
-.lab{display:inline-block;background:var(--l);color:var(--c);font-size:27px;padding:2px 14px;border-radius:12px 16px 10px 14px}
-.w{font-family:Mali;font-weight:700;font-size:56px;line-height:1.12;margin-top:6px}
-.d{font-size:30px;line-height:1.25;margin-top:6px;color:#2a2d3a}
-.e{font-size:30px;line-height:1.35;margin-top:8px}
-u{text-decoration:none;background:var(--c);color:#fff;padding:0 10px 2px;border-radius:10px 14px 9px 13px}
-.rows{margin-top:26px;font-size:36px;line-height:48px;display:grid;grid-template-columns:auto 1fr;column-gap:34px}
+.card{background:#fff;border-radius:26px;padding:26px 28px 28px;border:1.5px solid #e6ddcb;box-shadow:0 16px 30px -20px rgba(20,40,30,.45)}
+.lab{font-size:20px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--c)}
+.w{font-family:BG;font-weight:800;font-size:50px;line-height:1.04;margin-top:8px;letter-spacing:-.02em}
+.d{font-size:27px;line-height:1.36;margin-top:10px;color:#3b4641}
+.e{font-size:27px;line-height:1.45;margin-top:14px;padding-top:14px;border-top:2px dashed #e3dac7}
+u{text-decoration:none;background:var(--l);color:var(--c);font-weight:700;padding:1px 9px 2px;border-radius:9px}
+.rows{margin-top:34px;display:grid;grid-template-columns:max-content 1fr;column-gap:22px;row-gap:18px;align-items:center;font-size:34px;line-height:1.3}
 .rows div{display:contents}
-.rows b{font-family:Mali;font-weight:700;font-size:32px;color:var(--c)}
-.ex{margin-top:24px;font-size:36px;line-height:1.35}
-.ex div{padding-left:52px;position:relative;margin-top:6px}
-.ex div:before{position:absolute;left:0;top:-4px;font-family:Brush;font-size:48px}
-.ex .ok:before{content:"✓";color:#2f8f5b}.ex .no:before{content:"✗";color:#d23b3b}
-.ex .no{color:#8a8fa3;text-decoration:line-through;text-decoration-color:#d23b3b;text-decoration-thickness:3px}
-.enun{margin-top:28px;font-size:39px;line-height:1.32;border:3.5px solid var(--c);background:rgba(255,255,255,.6);padding:20px 28px 22px;border-radius:24px 32px 26px 30px/30px 24px 32px 26px;transform:rotate(-0.4deg)}
-.alts{margin-top:24px;font-size:40px;line-height:1.2;display:grid;gap:12px}
-.alts div{display:flex;gap:16px;align-items:baseline}
-.alts b{font-family:Mali;font-weight:700;color:var(--c);font-size:36px;min-width:64px}
-.bottom{display:flex;gap:26px;align-items:flex-start;margin-top:34px}
-.rule{flex:1;position:relative;background:#ffe27a;border:3px solid #e1b838;border-radius:26px 34px 24px 30px/30px 24px 32px 26px;padding:52px 24px 20px 26px;font-size:31px;line-height:1.28;transform:rotate(-0.8deg);margin-left:6px}
-.rule .tg{position:absolute;left:-14px;top:-16px;background:#1d2a66;color:#fff;font-family:Mali;font-weight:700;font-size:30px;padding:8px 18px;border-radius:10px 14px 9px 12px;transform:rotate(-4deg)}
-.post{flex:none;width:390px;background:#ffd5e2;padding:18px 24px 22px;transform:rotate(3deg);box-shadow:0 18px 22px -10px rgba(80,20,40,.35);font-family:Cav;font-size:37px;line-height:42px;color:#3b1830;margin-right:-50px}
-.post.solo{margin-left:auto;width:520px}
-.post h3{font-family:Brush;font-weight:400;font-size:46px;color:#c0264f;margin-bottom:2px}
-.post b{font-weight:700}
-.fonte{font-family:Cav;font-size:30px;color:#6b7087;margin-top:20px}
-.doodle{position:absolute}
-.handle{position:absolute;left:64px;bottom:22px;font-family:Inter,sans-serif;font-weight:700;font-size:24px;color:#4c3f2e}
-.save{position:absolute;right:60px;bottom:22px;font-family:Inter,sans-serif;font-weight:600;font-size:22px;color:#4c3f2e}
+.rows b{justify-self:start;min-width:60px;height:60px;padding:0 14px;border-radius:30px;background:var(--c);color:#fff;font-weight:800;font-size:25px;display:flex;align-items:center;justify-content:center}
+.ex{margin-top:30px;display:grid;gap:16px}
+.ex div{display:flex;gap:18px;align-items:center;font-size:34px;line-height:1.3;background:#fff;border-radius:20px;padding:16px 22px;border:1.5px solid #e6ddcb}
+.ex svg{flex:none}
+.ex .no span{color:#8a918c;text-decoration:line-through;text-decoration-color:#c9302c;text-decoration-thickness:3px}
+.enun{margin-top:34px;background:#fff;border-radius:26px;padding:30px 36px 34px;font-size:37px;line-height:1.42;border:1.5px solid #e6ddcb;box-shadow:0 16px 30px -20px rgba(20,40,30,.45)}
+.enun i{display:block;font-style:normal;font-size:20px;font-weight:800;letter-spacing:.12em;color:#8a948e;margin-bottom:10px}
+.alts{margin-top:28px;display:grid;gap:16px;padding-left:8px}
+.alts div{display:flex;align-items:center;gap:24px;font-size:37px}
+.bub{flex:none;width:58px;height:58px;border-radius:50%;border:3px solid #15201b;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:24px;background:#fff}
+.bub.on{background:var(--c);border-color:var(--c);color:#fff}
+.cartao{display:flex;gap:16px;margin-top:30px;align-items:center}
+.cartao i{font-style:normal;font-size:21px;font-weight:800;letter-spacing:.1em;color:#8a948e;text-transform:uppercase;margin-right:10px}
+.cartao .bub{width:68px;height:68px;font-size:28px}
+.cartao .bub.off{opacity:.3}
+.bottom{display:flex;gap:22px;margin-top:36px;align-items:stretch}
+.rule{flex:1.15;background:#123f30;color:#f4eee2;border-radius:26px;padding:26px 30px 28px;font-size:30px;line-height:1.4}
+.rule i{display:block;font-style:normal;font-size:20px;font-weight:800;letter-spacing:.14em;color:#ffcf3d;margin-bottom:10px}
+.rule b{color:#ffcf3d}
+.peg{flex:1;background:#fffaf8;border-radius:26px;padding:24px 28px 26px;border:3px dashed #d4544e;transform:rotate(-1.2deg)}
+.peg i{display:block;font-style:normal;font-size:20px;font-weight:800;letter-spacing:.14em;color:#c9302c;text-transform:uppercase;margin-bottom:4px}
+.peg p{font-family:Cav;font-weight:700;font-size:44px;line-height:1.08;color:#b3261e}
+.fonte{font-size:21px;color:#6d766f;margin-top:26px;line-height:1.45}
+footer{position:absolute;left:68px;right:68px;bottom:46px;display:flex;justify-content:space-between;align-items:center;border-top:2px solid rgba(21,32,27,.13);padding-top:22px}
+.handle{font-weight:800;font-size:24px}
+.rod{font-weight:600;font-size:24px;color:#3b4641}
 """.replace('FK/', FK)
 
-def page(i, d):
+def page(d):
     c, l, nome = COL.get(d['s'], COL['DICA'])
-    top = d.get('topo') or nome
-    h = f'<div class="date">{top}</div>'
-    h += f'<div class="tt"><span class="bulb">{svg("lightbulb", 112)}</span><span class="dash">{dash(c)}</span><h1>{hook(d["hook"])}</h1></div>'
+    h = f'<h1>{hook(d["hook"])}</h1>'
+    if d.get('cartao'):
+        h += '<div class="cartao"><i>gabarito</i>' + ''.join(
+            f'<span class="bub {"on" if x == d["cartao"] else "off"}">{x}</span>' for x in 'ABCDE') + '</div>'
     if 'stat' in d:
         h += f'<div class="stat"><b>{d["stat"][0]}</b><span>{d["stat"][1]}</span></div>'
     if d.get('ans'):
-        h += f'<p class="sub">{md(d["ans"], ring=True)}</p>'
+        h += f'<p class="sub">{md(d["ans"], sub=True)}</p>'
+    if d.get('enun'):
+        h += f'<div class="enun"><i>{d.get("enun_titulo", "QUESTÃO")}</i>{md(d["enun"])}</div>'
+    if 'alts' in d:
+        h += '<div class="alts">' + ''.join(
+            f'<div><span class="bub">{"ABCDE"[k]}</span><span>{md(a)}</span></div>' for k, a in enumerate(d['alts'])) + '</div>'
     if 'cards' in d:
         cls = 'grid one' if len(d['cards']) == 1 else 'grid'
         h += f'<div class="{cls}">' + ''.join(
-            f'<div class="card" style="border-radius:{RADII[k % 4]};transform:rotate({ROT[k % 4]}deg)">'
-            f'<span class="lab">{cd.get("lab", "")}</span><div class="w"><span class="hl">{cd["w"]}</span></div>'
+            f'<div class="card"><span class="lab">{cd.get("lab", "")}</span><div class="w">{cd["w"]}</div>'
             + (f'<div class="d">{md(cd["d"])}</div>' if cd.get('d') else '')
             + (f'<div class="e">{md(cd["e"])}</div>' if cd.get('e') else '') + '</div>'
-            for k, cd in enumerate(d['cards'])) + '</div>'
-    if d.get('enun'):
-        h += f'<div class="enun">{md(d["enun"])}</div>'
-    if 'alts' in d:
-        h += '<div class="alts">' + ''.join(
-            f'<div><b>({"ABCDE"[k]})</b><span>{md(a)}</span></div>' for k, a in enumerate(d['alts'])) + '</div>'
+            for cd in d['cards']) + '</div>'
     if 'steps' in d:
         h += '<div class="rows">' + ''.join(f'<div><b>{a}</b><span>{md(b)}</span></div>' for a, b in d['steps']) + '</div>'
     if 'ex' in d:
         h += '<div class="ex">' + ''.join(
-            f'<div class="{"no" if "<s>" in e else "ok"}">{md(e.replace("<s>", "").replace("</s>", ""))}</div>' for e in d['ex']) + '</div>'
+            (f'<div class="no">{NO}<span>{md(e.replace("<s>", "").replace("</s>", ""))}</span></div>' if '<s>' in e
+             else f'<div class="ok">{OK}<span>{md(e)}</span></div>') for e in d['ex']) + '</div>'
     peg, regra = d.get('peg'), d.get('regra')
     if peg or regra:
         h += '<div class="bottom">'
         if regra:
-            h += f'<div class="rule"><span class="tg">REGRA:</span>{md(regra)}</div>'
+            h += f'<div class="rule"><i>{d.get("regra_titulo", "REGRA")}</i>{md(regra)}</div>'
         if peg:
-            tit = 'Fique atento!' if d['s'] == 'NEWS' else (d.get('peg_titulo') or 'Pegadinha!')
-            h += f'<div class="post{"" if regra else " solo"}"><h3>{tit}</h3>{md(peg)}</div>'
+            tit = d.get('peg_titulo') or ('Fique atento' if d['s'] == 'NEWS' else 'Pegadinha')
+            h += f'<div class="peg"><i>{tit}</i><p>{md(peg)}</p></div>'
         h += '</div>'
     if d.get('fonte'):
         h += f'<div class="fonte">{d["fonte"]}</div>'
-    doodles = (f'<span class="doodle" style="left:-34px;bottom:150px">{star(42, c)}</span>'
-               f'<span class="doodle" style="left:300px;bottom:6px;transform:rotate(-8deg)">{svg("book", 112)}</span>'
-               f'<span class="doodle" style="left:480px;bottom:30px">{star(34, c)}</span>')
-    body = (f'<div class="page" style="--c:{c};--l:{l}">'
-            '<div class="tape" style="left:70px;transform:rotate(-6deg)"></div><div class="tape" style="right:60px;transform:rotate(5deg)"></div>'
-            f'<div id="c">{h}</div>{doodles}</div>'
-            f'<div class="handle">@concurseiroemateriais</div><div class="save">{d.get("rodape", "salve para revisar ✎")}</div>')
-    return f'<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}</body></html>'
+    body = (f'<div class="blob"></div><div class="blob2"></div>'
+            f'<div class="frame"><header><span class="pill">{d.get("topo") or nome}</span>'
+            f'<span class="tag">{d.get("tag", "")}</span></header><div id="c">{h}</div></div>'
+            f'<footer><span class="handle">@concurseiroemateriais</span><span class="rod">{d.get("rodape", "salve para revisar")}</span></footer>')
+    return (f'<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><style>{CSS}</style></head>'
+            f'<body style="--c:{c};--l:{l}">{body}</body></html>')
 
-FIT = '''() => { const c=document.getElementById("c"), p=document.querySelector(".page");
-  const lim = p.offsetHeight - 130;
+# Ajusta o zoom do conteúdo para caber entre o selo e o rodapé. Escala ideal: 85 a 125.
+FIT = '''() => { const c=document.getElementById("c"), f=document.querySelector(".frame");
+  const lim = f.offsetHeight - c.offsetTop;
   const fits=k=>{c.style.zoom=k; return c.offsetHeight*k <= lim;};
   let lo=0.70, hi=1.25; if(fits(hi)) return 125; for(let n=0;n<14;n++){const m=(lo+hi)/2; if(fits(m)) lo=m; else hi=m;}
   fits(lo); return Math.round(lo*100); }'''
@@ -170,14 +169,14 @@ async def main():
         b = await p.chromium.launch(executable_path=exe, args=['--allow-file-access-from-files'])
         pg = await b.new_page(viewport={'width': 1080, 'height': 1350})
         for i, d in enumerate(D, 1):
-            # carrossel: "slides" é uma lista de lâminas; cada uma herda s/topo do post.
+            # carrossel: "slides" é uma lista de lâminas; cada uma herda s/topo/tag do post.
             # Saída: Post_01.png (1ª lâmina), Post_01_2.png, Post_01_3.png...
-            base = {k: v for k, v in d.items() if k in ('s', 'topo')}
+            base = {k: v for k, v in d.items() if k in ('s', 'topo', 'tag')}
             slides = [dict(base, **sl) for sl in d['slides']] if 'slides' in d else [d]
             for j, sd in enumerate(slides, 1):
                 suf = f'{i:02d}' if j == 1 else f'{i:02d}_{j}'
                 f = f'{OUT}/post_{suf}.html'
-                open(f, 'w', encoding='utf-8').write(page(i, sd))
+                open(f, 'w', encoding='utf-8').write(page(sd))
                 await pg.goto('file://' + f); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(250)
                 k = await pg.evaluate(FIT)
                 print(suf, 'escala %', k)
