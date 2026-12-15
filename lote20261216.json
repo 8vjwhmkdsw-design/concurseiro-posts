@@ -1,0 +1,84 @@
+[
+ {
+  "s": "PT",
+  "topo": "Questão do dia · Português",
+  "tag": "treino no estilo Cesgranrio",
+  "slides": [
+   {
+    "hook": "Só uma está {y:certa}",
+    "ans": "Olho nos verbos antes de arrastar.",
+    "enun": "Um recenseador anotou estas frases no relatório de campo. Qual delas respeita a concordância verbal da norma-padrão?",
+    "alts": [
+     "Haviam muitos produtores ausentes na primeira visita.",
+     "Houve problemas com o sinal do celular durante a entrevista.",
+     "Existe, na comunidade, vários estabelecimentos sem registro.",
+     "Faziam três meses que a lavoura não recebia chuva.",
+     "Devem haver outras propriedades depois da ponte."
+    ],
+    "peg_titulo": "Sua vez",
+    "peg": "Comenta a letra que você marcou!",
+    "rodape": "arraste para ver a resposta →"
+   },
+   {
+    "hook": "Resposta: letra {y:B}",
+    "cartao": "B",
+    "ans": "**Houve problemas** está certo. As outras, corrigidas:",
+    "steps": [
+     [
+      "A",
+      "[[Havia]] muitos produtores"
+     ],
+     [
+      "C",
+      "[[Existem]] vários estabelecimentos"
+     ],
+     [
+      "D",
+      "[[Fazia]] três meses"
+     ],
+     [
+      "E",
+      "[[Deve]] haver outras propriedades"
+     ]
+    ],
+    "regra_titulo": "ATALHO",
+    "regra": "Haver no sentido de existir ou ocorrer e fazer indicando tempo ficam no singular. O auxiliar também: <b>deve haver</b>.",
+    "peg": "A letra C engana: existir não é como haver. Ele vai para o plural: existem vários estabelecimentos."
+   }
+  ]
+ },
+ {
+  "s": "MAT",
+  "topo": "Matemática · resumo",
+  "hook": "Hectare, m² e km² {y:sem susto}",
+  "ans": "Em área, cada degrau vale {y:× 100}, não × 10.",
+  "cards": [
+   {
+    "lab": "01 · hectare",
+    "w": "1 ha",
+    "d": "= 10.000 m²",
+    "e": "quadrado de [[100 m × 100 m]]"
+   },
+   {
+    "lab": "02 · quilômetro²",
+    "w": "1 km²",
+    "d": "= 100 ha",
+    "e": "= [[1.000.000 m²]]"
+   },
+   {
+    "lab": "03 · metro² → hectare",
+    "w": "÷ 10.000",
+    "d": "de m² para hectare",
+    "e": "25.000 m² = [[2,5 ha]]"
+   },
+   {
+    "lab": "04 · hectare → metro²",
+    "w": "× 10.000",
+    "d": "de hectare para m²",
+    "e": "3,2 ha = [[32.000 m²]]"
+   }
+  ],
+  "regra": "1 hectare é o mesmo que 1 hm² (hectômetro quadrado).",
+  "peg": "1&nbsp;km = 1.000&nbsp;m, mas 1&nbsp;km² = 1.000.000&nbsp;m². Em área, o fator vai ao quadrado."
+ }
+]

@@ -76,5 +76,13 @@ Motivo: posts genéricos tiveram alcance médio de 32 e zero comentários; os po
 - Rodízio das 18h: RESUMO (PT ou MAT) ↔ IBGE (serviço ou curiosidade); próxima: RESUMO. Às segundas, 18h = CONTAGEM (primeira: 21/12/2026)
 - Métricas da semana: primeira leitura na segunda 21/12/2026
 
+## Lote 20261216 (16/12/2026) — imagens em posts20261216/ (lote20261216.json)
+- PT (12h, carrossel, questão do dia): concordância verbal com haver/fazer impessoais e existir. Enunciado: frases do relatório de campo de um recenseador; qual respeita a concordância verbal da norma-padrão? (A) Haviam muitos produtores ausentes na primeira visita. (B) Houve problemas com o sinal do celular durante a entrevista. (C) Existe, na comunidade, vários estabelecimentos sem registro. (D) Faziam três meses que a lavoura não recebia chuva. (E) Devem haver outras propriedades depois da ponte. GABARITO: B. Distrator principal: C (existir concorda: existem). Atalho: haver = existir/ocorrer e fazer = tempo passado ficam no singular; o auxiliar também (deve haver)
+- RESUMO MAT (18h): medidas de área — 1 ha = 10.000 m² (100 m × 100 m) = 1 hm²; 1 km² = 100 ha = 1.000.000 m²; m² → ha: ÷ 10.000 (25.000 m² = 2,5 ha); ha → m²: × 10.000 (3,2 ha = 32.000 m²); em área cada degrau vale × 100; pegadinha: 1 km = 1.000 m, mas 1 km² = 1.000.000 m²
+- Produto: NÃO citado em 16/12 — próxima menção: 17/12
+- Edital nº 3/2026 reconferido em 15/12 (cópia do PDF em agrobase.com.br): prova em 31/01/2027, 13h às 17h, horário de Brasília (item 10.1); 15 PT + 15 MAT + 30 CT = 60 pontos (item 10.6); mínimo de 18 pontos e de 1 ponto em cada disciplina (item 11.1). O Anexo III (conteúdo programático) não estava legível nessa cópia
+- PRÓXIMA questão do dia (12h): CT (depois MAT, depois PT). CT só com trecho aberto e conferido no documento oficial da Cesgranrio; se não abrir, trocar por MAT e anotar
+- PRÓXIMO 18h: IBGE (17/12), depois RESUMO (18/12), IBGE (19/12), RESUMO (20/12); segunda 21/12 = CONTAGEM + leitura de métricas
+
 ## Posts anteriores do perfil (IBGE)
 - Dicas IBGE Recenseador: Censo Agro conta estabelecimentos; Censo Agro 1990; quem supervisiona (ACS); nome no endereço; produtor sem área; censo × senso; vírgula sujeito-verbo; regra de três inversa
