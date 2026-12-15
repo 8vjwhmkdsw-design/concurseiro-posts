@@ -1,0 +1,43 @@
+[
+ {
+  "s": "MAT",
+  "topo": "Questão do dia · Matemática",
+  "slides": [
+   {
+    "hook": "Quantos {y:faltam}?",
+    "ans": "Treino no estilo Cesgranrio. Responda antes de arrastar.",
+    "enun": "Um recenseador precisa visitar 240 estabelecimentos agropecuários. Na primeira semana, ele visitou 30% deles. Quantos estabelecimentos ainda faltam visitar?",
+    "alts": [
+     "72",
+     "120",
+     "160",
+     "168",
+     "210"
+    ],
+    "peg_titulo": "Sua vez :)",
+    "peg": "Comenta a letra<br>que você marcou!",
+    "rodape": "arraste para ver a resposta →"
+   },
+   {
+    "hook": "Resposta: letra {y:D}",
+    "ans": "Ainda faltam **168** estabelecimentos.",
+    "steps": [
+     [
+      "1º",
+      "10% de 240 = 24"
+     ],
+     [
+      "2º",
+      "30% = 3 × 24 = 72 (já visitados)"
+     ],
+     [
+      "3º",
+      "Faltam 240 − 72 = 168"
+     ]
+    ],
+    "regra": "Atalho: fez 30%? Então faltam 70%.<br>0,7 × 240 = 168",
+    "peg": "A letra A (72) é o que ele JÁ visitou. Releia o que a questão pede."
+   }
+  ]
+ }
+]

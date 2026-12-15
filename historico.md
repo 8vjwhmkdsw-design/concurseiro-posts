@@ -62,10 +62,15 @@
 ## Lote 20261215 (15/12/2026)
 - Sem posts em 12, 13 e 14/12/2026 (não houve execução nesses dias)
 - NEWS (7h30): Banco Central (Bacen) — 170 vagas autorizadas (Portaria MGI nº 5.508/2026): Auditor 100 (R$ 20.000,00), Técnico 50 (R$ 8.300,00), Procurador 20 (R$ 27.264,30); FGV contratada (18/11/2026) para Auditor e Técnico; edital previsto até 30/12/2026 (informação do Bacen); provas nas 27 capitais
-- DICA (12h30): flashcards — 1 pergunta por cartão, verso curto, responder antes de virar (recordação ativa), separar os erros; escrever com as próprias palavras
-- DIR (19h): Direito Penal — excludentes de ilicitude do art. 23 do CP (estado de necessidade: perigo atual; legítima defesa: agressão atual ou iminente; estrito cumprimento de dever legal; exercício regular de direito); flagrante obrigatório (policial deve) × facultativo (qualquer pessoa pode), art. 301 do CPP; excesso doloso ou culposo (art. 23, parágrafo único)
-- Linha do IBGE Recenseador ("material completo no link da bio") usada no post de 19h de 15/12/2026 — próxima: 19h de 18/12/2026
-- Rodízio de matérias (19h): próxima matéria: INFO
+- DICA (12h30) flashcards e DIR (19h) excludentes de ilicitude: gerados, mas APAGADOS do Buffer antes de publicar (mudança de linha em 15/12)
+
+## NOVA LINHA a partir de 15/12/2026: só IBGE Recenseador, 2 posts por dia
+Motivo: posts genéricos tiveram alcance médio de 32 e zero comentários; os posts sobre IBGE/material tiveram alcance 2 a 4 vezes maior.
+
+## Lote 20261215b (15/12/2026)
+- MAT (19h, carrossel): questão do dia de porcentagem — recenseador com 240 estabelecimentos, visitou 30%, faltam 168 (letra D); distrator A = 72 (já visitados); atalho 0,7 × 240
+- Menção ao material (simulados) usada na legenda de 15/12 — próxima: 17/12
+- Próximo rodízio da questão do dia (12h30): PT → CT → MAT; próxima: PT
 
 ## Posts anteriores do perfil (IBGE)
 - Dicas IBGE Recenseador: Censo Agro conta estabelecimentos; Censo Agro 1990; quem supervisiona (ACS); nome no endereço; produtor sem área; censo × senso; vírgula sujeito-verbo; regra de três inversa

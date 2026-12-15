@@ -20,6 +20,9 @@ COL = {
     'DICA': ('#5b3fc4', '#e5defb', 'Dica de estudo'),
     'NEWS': ('#c0264f', '#fbd9e3', 'Notícia de concurso'),
     'INFO': ('#0f7f95', '#d3eef3', 'Informática'),
+    'MAT':  ('#c95a12', '#fde3cf', 'Matemática'),
+    'CT':   ('#1f7a4c', '#d6efe1', 'Conhecimentos Técnicos'),
+    'IBGE': ('#0f7f95', '#d3eef3', 'IBGE Recenseador'),
 }
 
 def star(s, c):
@@ -91,6 +94,10 @@ u{text-decoration:none;background:var(--c);color:#fff;padding:0 10px 2px;border-
 .ex div:before{position:absolute;left:0;top:-4px;font-family:Brush;font-size:48px}
 .ex .ok:before{content:"✓";color:#2f8f5b}.ex .no:before{content:"✗";color:#d23b3b}
 .ex .no{color:#8a8fa3;text-decoration:line-through;text-decoration-color:#d23b3b;text-decoration-thickness:3px}
+.enun{margin-top:28px;font-size:39px;line-height:1.32;border:3.5px solid var(--c);background:rgba(255,255,255,.6);padding:20px 28px 22px;border-radius:24px 32px 26px 30px/30px 24px 32px 26px;transform:rotate(-0.4deg)}
+.alts{margin-top:24px;font-size:40px;line-height:1.2;display:grid;gap:12px}
+.alts div{display:flex;gap:16px;align-items:baseline}
+.alts b{font-family:Mali;font-weight:700;color:var(--c);font-size:36px;min-width:64px}
 .bottom{display:flex;gap:26px;align-items:flex-start;margin-top:34px}
 .rule{flex:1;position:relative;background:#ffe27a;border:3px solid #e1b838;border-radius:26px 34px 24px 30px/30px 24px 32px 26px;padding:52px 24px 20px 26px;font-size:31px;line-height:1.28;transform:rotate(-0.8deg);margin-left:6px}
 .rule .tg{position:absolute;left:-14px;top:-16px;background:#1d2a66;color:#fff;font-family:Mali;font-weight:700;font-size:30px;padding:8px 18px;border-radius:10px 14px 9px 12px;transform:rotate(-4deg)}
@@ -121,6 +128,11 @@ def page(i, d):
             + (f'<div class="d">{md(cd["d"])}</div>' if cd.get('d') else '')
             + (f'<div class="e">{md(cd["e"])}</div>' if cd.get('e') else '') + '</div>'
             for k, cd in enumerate(d['cards'])) + '</div>'
+    if d.get('enun'):
+        h += f'<div class="enun">{md(d["enun"])}</div>'
+    if 'alts' in d:
+        h += '<div class="alts">' + ''.join(
+            f'<div><b>({"ABCDE"[k]})</b><span>{md(a)}</span></div>' for k, a in enumerate(d['alts'])) + '</div>'
     if 'steps' in d:
         h += '<div class="rows">' + ''.join(f'<div><b>{a}</b><span>{md(b)}</span></div>' for a, b in d['steps']) + '</div>'
     if 'ex' in d:
@@ -143,7 +155,7 @@ def page(i, d):
     body = (f'<div class="page" style="--c:{c};--l:{l}">'
             '<div class="tape" style="left:70px;transform:rotate(-6deg)"></div><div class="tape" style="right:60px;transform:rotate(5deg)"></div>'
             f'<div id="c">{h}</div>{doodles}</div>'
-            '<div class="handle">@concurseiroemateriais</div><div class="save">salve para revisar ✎</div>')
+            f'<div class="handle">@concurseiroemateriais</div><div class="save">{d.get("rodape", "salve para revisar ✎")}</div>')
     return f'<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}</body></html>'
 
 FIT = '''() => { const c=document.getElementById("c"), p=document.querySelector(".page");
@@ -158,12 +170,18 @@ async def main():
         b = await p.chromium.launch(executable_path=exe, args=['--allow-file-access-from-files'])
         pg = await b.new_page(viewport={'width': 1080, 'height': 1350})
         for i, d in enumerate(D, 1):
-            f = f'{OUT}/post_{i:02d}.html'
-            open(f, 'w', encoding='utf-8').write(page(i, d))
-            await pg.goto('file://' + f); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(250)
-            k = await pg.evaluate(FIT)
-            print(i, 'escala %', k)
-            await pg.screenshot(path=f'{OUT}/Post_{i:02d}.png')
+            # carrossel: "slides" é uma lista de lâminas; cada uma herda s/topo do post.
+            # Saída: Post_01.png (1ª lâmina), Post_01_2.png, Post_01_3.png...
+            base = {k: v for k, v in d.items() if k in ('s', 'topo')}
+            slides = [dict(base, **sl) for sl in d['slides']] if 'slides' in d else [d]
+            for j, sd in enumerate(slides, 1):
+                suf = f'{i:02d}' if j == 1 else f'{i:02d}_{j}'
+                f = f'{OUT}/post_{suf}.html'
+                open(f, 'w', encoding='utf-8').write(page(i, sd))
+                await pg.goto('file://' + f); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(250)
+                k = await pg.evaluate(FIT)
+                print(suf, 'escala %', k)
+                await pg.screenshot(path=f'{OUT}/Post_{suf}.png')
         await b.close()
 
 asyncio.run(main())

@@ -20,6 +20,15 @@ Requer: Python 3 e playwright (pip install playwright --break-system-packages; s
 - `regra` (opcional): faixa amarela "REGRA:"
 - `peg` (opcional): post-it rosa. Título padrão "Pegadinha!" (em NEWS: "Fique atento!"); troque com `peg_titulo` (ex.: "Macete :)"). Aceita `<br>`
 - `fonte` (obrigatório em NEWS): linha manuscrita de fonte
+- `enun` (opcional): enunciado de questão, num quadro. `alts`: lista com as 5 alternativas, que viram (A) a (E)
+- `rodape` (opcional): texto do canto inferior direito. Padrão: "salve para revisar ✎". Na 1ª lâmina de questão use "arraste para ver a resposta →"
+- `slides` (opcional): CARROSSEL. Lista de lâminas; cada lâmina aceita os mesmos campos de um post (hook, ans, enun, alts, cards, steps, regra, peg…) e herda `s` e `topo` do post. Saída: Post_01.png (1ª lâmina), Post_01_2.png, Post_01_3.png…
+
+Categorias extras para o IBGE: `MAT` Matemática, `CT` Conhecimentos Técnicos, `IBGE` (serviço/curiosidade do IBGE Recenseador).
+
+Questão do dia (carrossel de 2 lâminas) — veja lote20261215b.json:
+- lâmina 1: hook curto, ans "Treino no estilo Cesgranrio. Responda antes de arrastar.", enun, alts, peg_titulo "Sua vez :)", peg "Comenta a letra<br>que você marcou!", rodape "arraste para ver a resposta →"
+- lâmina 2: hook "Resposta: letra {y:X}", ans com o resultado, steps com a resolução, regra (atalho, curto) e peg (a pegadinha / o distrator)
 
 Boas combinações: cards (4) + regra + peg · stat + cards (2) + peg + fonte · steps + peg · cards (2) + ex + peg.
 Não use cards e steps juntos.
