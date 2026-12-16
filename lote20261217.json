@@ -1,0 +1,71 @@
+[
+ {
+  "s": "MAT",
+  "topo": "Questão do dia · Matemática",
+  "tag": "treino no estilo Cesgranrio",
+  "slides": [
+   {
+    "hook": "Quanto mede {y:de verdade}?",
+    "ans": "Sem calculadora, como no dia da prova.",
+    "enun": "No mapa de um setor de coleta, feito na escala 1:5.000, a estrada que liga a sede de uma fazenda à porteira mede 8 cm. Qual é o comprimento real dessa estrada?",
+    "alts": [
+     "40 m",
+     "50 m",
+     "400 m",
+     "625 m",
+     "4.000 m"
+    ],
+    "peg_titulo": "Sua vez",
+    "peg": "Comenta a letra que você marcou!",
+    "rodape": "arraste para ver a resposta →"
+   },
+   {
+    "hook": "Resposta: letra {y:C}",
+    "cartao": "C",
+    "ans": "A estrada tem **400 m** de comprimento.",
+    "steps": [
+     [
+      "1º",
+      "1 cm no mapa = 5.000 cm no real"
+     ],
+     [
+      "2º",
+      "8 × 5.000 = 40.000 cm"
+     ],
+     [
+      "3º",
+      "40.000 cm ÷ 100 = 400 m"
+     ]
+    ],
+    "regra_titulo": "ATALHO",
+    "regra": "Na escala 1:5.000, 1&nbsp;cm vale 50&nbsp;m.<br>8 × 50 = <b>400&nbsp;m</b>",
+    "peg": "A letra A (40&nbsp;m) sai de dividir por 1.000. De cm para&nbsp;m, divida por 100."
+   }
+  ]
+ },
+ {
+  "s": "IBGE",
+  "topo": "IBGE Recenseador · edital",
+  "hook": "O mínimo para {y:não ser eliminado}",
+  "stat": [
+   "18",
+   "pontos de 60<br>(30% da prova)"
+  ],
+  "ans": "E pelo menos **1 ponto** em cada uma das 3 disciplinas.",
+  "cards": [
+   {
+    "lab": "Português · Matemática",
+    "w": "15 + 15",
+    "d": "questões"
+   },
+   {
+    "lab": "Conhecimentos Técnicos",
+    "w": "30",
+    "d": "questões, metade da prova"
+   }
+  ],
+  "peg_titulo": "Desempate",
+  "peg": "Com a mesma nota, depois de quem tem 60 anos ou mais, fica na frente quem fez mais pontos em Conhecimentos Técnicos. Depois, em Matemática.",
+  "fonte": "Fonte: Edital IBGE nº 3/2026 (Cesgranrio), itens 10.6, 11.1 e 12.3.1."
+ }
+]
