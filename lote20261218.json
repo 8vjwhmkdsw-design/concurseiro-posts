@@ -1,0 +1,84 @@
+[
+ {
+  "s": "PT",
+  "topo": "Questão do dia · Português",
+  "tag": "treino no estilo Cesgranrio",
+  "slides": [
+   {
+    "hook": "Qual frase {y:segue a norma}?",
+    "ans": "Pense no que cada verbo pede antes de arrastar.",
+    "enun": "No treinamento para o Censo Agro, uma equipe escreveu as frases abaixo. Qual delas está de acordo com a regência verbal da norma-padrão?",
+    "alts": [
+     "O recenseador chegou na fazenda antes das 8 horas.",
+     "Prefiro mais o trabalho de campo do que o de escritório.",
+     "O produtor não obedeceu o horário combinado com a equipe.",
+     "Os novos recenseadores assistiram o vídeo do treinamento.",
+     "A supervisora informou aos recenseadores o novo roteiro."
+    ],
+    "peg_titulo": "Sua vez",
+    "peg": "Comenta a letra que você marcou!",
+    "rodape": "arraste para ver a resposta →"
+   },
+   {
+    "hook": "Resposta: letra {y:E}",
+    "cartao": "E",
+    "ans": "A E segue a norma: **informou aos recenseadores**. As outras, corrigidas:",
+    "steps": [
+     [
+      "A",
+      "chegou [[à]] fazenda"
+     ],
+     [
+      "B",
+      "prefiro o campo [[ao]] escritório"
+     ],
+     [
+      "C",
+      "obedeceu [[ao]] horário"
+     ],
+     [
+      "D",
+      "assistiram [[ao]] vídeo"
+     ]
+    ],
+    "regra_titulo": "ATALHO",
+    "regra": "Chegar <b>a</b> um lugar. Assistir <b>a</b> (= ver). Obedecer <b>a</b>. Preferir uma coisa <b>a</b> outra.",
+    "peg": "A letra D engana porque é assim que a gente fala. Mas assistir, no sentido de ver, pede “a”: assistiram ao vídeo."
+   }
+  ]
+ },
+ {
+  "s": "PT",
+  "topo": "Português · resumo",
+  "hook": "Voz ativa ou {y:passiva}?",
+  "ans": "Veja se o sujeito {y:pratica} ou {y:sofre} a ação.",
+  "cards": [
+   {
+    "lab": "01 · ativa",
+    "w": "faz a ação",
+    "d": "O sujeito pratica a ação.",
+    "e": "[[O recenseador]] visitou a fazenda."
+   },
+   {
+    "lab": "02 · passiva analítica",
+    "w": "ser + particípio",
+    "d": "O sujeito sofre a ação.",
+    "e": "A fazenda [[foi visitada]] por ele."
+   },
+   {
+    "lab": "03 · passiva sintética",
+    "w": "verbo + se",
+    "d": "Com verbo que pede objeto direto.",
+    "e": "[[Visitaram-se]] as fazendas."
+   },
+   {
+    "lab": "04 · reflexiva",
+    "w": "faz e sofre",
+    "d": "A ação volta para o sujeito.",
+    "e": "Ele [[se identificou]] na porteira."
+   }
+  ],
+  "regra": "Na reescrita, o verbo ser fica no tempo do verbo original: visitou → <b>foi</b> visitada.",
+  "peg": "Verbo + se concorda com o sujeito: alugam-se casas. Com preposição, fica no singular: precisa-se de ajudantes."
+ }
+]
