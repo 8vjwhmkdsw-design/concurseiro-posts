@@ -1,0 +1,75 @@
+[
+ {
+  "s": "MAT",
+  "topo": "Questão do dia · Matemática",
+  "tag": "treino no estilo Cesgranrio",
+  "slides": [
+   {
+    "hook": "Quantos a {y:mais}?",
+    "ans": "Faça a conta no papel antes de arrastar.",
+    "enun": "Um supervisor vai dividir 126 estabelecimentos agropecuários de um setor entre dois recenseadores, em partes diretamente proporcionais ao número de dias que cada um vai trabalhar nesse setor: Ana trabalhará 4 dias, e Bruno, 5 dias. Quantos estabelecimentos Bruno receberá a mais do que Ana?",
+    "alts": [
+     "7",
+     "14",
+     "56",
+     "63",
+     "70"
+    ],
+    "peg_titulo": "Sua vez",
+    "peg": "Comenta a letra que você marcou!",
+    "rodape": "arraste para ver a resposta →"
+   },
+   {
+    "hook": "Resposta: letra {y:B}",
+    "cartao": "B",
+    "ans": "Bruno recebe **14** estabelecimentos a mais.",
+    "steps": [
+     [
+      "1º",
+      "Total de partes: 4 + 5 = 9"
+     ],
+     [
+      "2º",
+      "Cada parte: 126 ÷ 9 = 14"
+     ],
+     [
+      "3º",
+      "Ana: 4 × 14 = 56 · Bruno: 5 × 14 = 70"
+     ],
+     [
+      "4º",
+      "Diferença: 70 − 56 = 14"
+     ]
+    ],
+    "regra_titulo": "ATALHO",
+    "regra": "Bruno tem 1 parte a mais (5 − 4 = 1).<br>1 parte = 126 ÷ 9 = <b>14</b>",
+    "peg": "A letra E (70) é o total do Bruno. A pergunta é quanto ele recebe A MAIS do que Ana."
+   }
+  ]
+ },
+ {
+  "s": "IBGE",
+  "topo": "IBGE Recenseador · edital",
+  "hook": "Quanto ganha o {y:recenseador}?",
+  "stat": [
+   "4.370",
+   "reais por mês, no máximo<br>(parte fixa + produção)"
+  ],
+  "ans": "Parte fixa de **R$&nbsp;1.741,00** + produção de até **R$&nbsp;2.629,00**.",
+  "cards": [
+   {
+    "lab": "auxílio-alimentação",
+    "w": "R$&nbsp;1.192,00",
+    "d": "além da remuneração"
+   },
+   {
+    "lab": "jornada",
+    "w": "40 horas",
+    "d": "por semana"
+   }
+  ],
+  "peg_titulo": "Fique atento",
+  "peg": "A produção depende das entrevistas feitas e das unidades visitadas. Cada contrato vale 15 dias e pode ser prorrogado, a critério do IBGE.",
+  "fonte": "Fonte: Edital IBGE nº 3/2026 (Cesgranrio), itens 3.1, 3.3, 3.4 e 3.6.1."
+ }
+]
