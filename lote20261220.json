@@ -1,0 +1,52 @@
+[
+ {
+  "s": "PT",
+  "topo": "Questão do dia · Português",
+  "tag": "treino no estilo Cesgranrio",
+  "slides": [
+   {
+    "hook": "Qual frase está {y:correta}?",
+    "ans": "Olho nas palavras que mudam de forma.",
+    "enun": "Ao revisar um relatório de campo, a supervisora destacou as frases abaixo. Qual delas está de acordo com a concordância nominal da norma-padrão?",
+    "alts": [
+     "É necessário paciência nas entrevistas mais longas.",
+     "Seguem anexo ao relatório as fichas dos produtores.",
+     "A produtora ficou meia preocupada com as perguntas.",
+     "Havia bastante propriedades sem acesso por estrada.",
+     "É proibida entrada de pessoas estranhas na sede."
+    ],
+    "peg_titulo": "Sua vez",
+    "peg": "Comenta a letra que você marcou!",
+    "rodape": "arraste para ver a resposta →"
+   },
+   {
+    "hook": "Resposta: letra {y:A}",
+    "cartao": "A",
+    "ans": "**É necessário paciência** está certa. As outras, corrigidas:",
+    "steps": [
+     ["B", "Seguem [[anexas]] as fichas"],
+     ["C", "Ficou [[meio]] preocupada"],
+     ["D", "Havia [[bastantes]] propriedades"],
+     ["E", "É [[proibido]] entrada ou é proibida [[a]] entrada"]
+    ],
+    "regra_titulo": "ATALHO",
+    "regra": "Anexo e bastante (= muitos) concordam com o nome. Meio (= um pouco) não muda.",
+    "peg": "A letra A parece errada porque paciência é feminina. Sem artigo, fica no masculino: é necessário paciência. Com artigo, concorda: é necessária a paciência."
+   }
+  ]
+ },
+ {
+  "s": "MAT",
+  "topo": "Matemática · resumo",
+  "hook": "Do texto para a {y:equação}",
+  "ans": "Traduza o enunciado {y:antes} de fazer conta.",
+  "cards": [
+   {"lab": "01 · o dobro", "w": "2x", "d": "duas vezes o número", "e": "se x = 8, dá [[16]]"},
+   {"lab": "02 · a metade", "w": "x ÷ 2", "d": "o número dividido por 2", "e": "se x = 8, dá [[4]]"},
+   {"lab": "03 · a mais", "w": "x + 5", "d": "5 a mais que o número", "e": "se x = 8, dá [[13]]"},
+   {"lab": "04 · o triplo menos 4", "w": "3x − 4", "d": "três vezes o número, menos 4", "e": "se x = 8, dá [[20]]"}
+  ],
+  "regra": "Para achar o x, desfaça as contas com a operação inversa: 3x + 5 = 20 → 3x = 15 → <b>x = 5</b>",
+  "peg": "O dobro de um número mais 3 é 2x + 3. O dobro da soma do número com 3 é 2(x + 3)."
+ }
+]
