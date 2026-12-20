@@ -1,0 +1,47 @@
+[
+ {
+  "s": "MAT",
+  "topo": "Questão do dia · Matemática",
+  "tag": "treino no estilo Cesgranrio",
+  "slides": [
+   {
+    "hook": "Quanto de {y:arame}?",
+    "ans": "Desenhe o pasto antes de fazer a conta.",
+    "enun": "Durante uma entrevista do Censo Agro, um produtor contou que vai cercar todo o contorno de um pasto retangular de 120 m de comprimento por 80 m de largura, usando 4 fios de arame. Sem considerar perdas, quantos metros de arame serão necessários?",
+    "alts": ["400 m", "800 m", "1.600 m", "9.600 m", "38.400 m"],
+    "peg_titulo": "Sua vez",
+    "peg": "Comenta a letra que você marcou!",
+    "rodape": "arraste para ver a resposta →"
+   },
+   {
+    "hook": "Resposta: letra {y:C}",
+    "cartao": "C",
+    "ans": "Serão **1.600 m** de arame.",
+    "steps": [
+     ["1º", "Contorno: 120 + 80 + 120 + 80 = 400 m"],
+     ["2º", "Cada fio dá uma volta inteira: 400 m"],
+     ["3º", "4 fios: 4 × 400 = 1.600 m"]
+    ],
+    "regra_titulo": "ATALHO",
+    "regra": "Perímetro do retângulo = 2 × (comprimento + largura).<br>2 × 200 = 400 → × 4 = <b>1.600</b>",
+    "peg": "A letra B (800) soma só 120 + 80, que é meia volta. A D (9.600) é a área do pasto, não o contorno."
+   }
+  ]
+ },
+ {
+  "s": "IBGE",
+  "topo": "IBGE Recenseador · contagem",
+  "hook": "Contagem para a {y:prova}",
+  "stat": ["41", "dias até 31/01/2027<br>(prova das 13h às 17h)"],
+  "ans": "O que revisar de **21 a 27/12**:",
+  "steps": [
+   ["PT", "concordância, regência e vozes verbais"],
+   ["MAT", "porcentagem, divisão proporcional, áreas e perímetros"],
+   ["CT", "comece a apostila oficial da Cesgranrio"],
+   ["Treino", "1 questão por dia, com tempo marcado"]
+  ],
+  "peg_titulo": "Fique atento",
+  "peg": "Conhecimentos Técnicos são 30 das 60 questões. E é preciso fazer pelo menos 1 ponto em cada disciplina.",
+  "fonte": "Fonte: Edital IBGE nº 3/2026 (Cesgranrio), itens 10.1, 10.6 e 11.1."
+ }
+]
