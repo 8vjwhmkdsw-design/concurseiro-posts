@@ -1,0 +1,75 @@
+[
+ {
+  "s": "PT",
+  "topo": "Questão do dia · Português",
+  "tag": "treino no estilo Cesgranrio",
+  "slides": [
+   {
+    "hook": "Qual mensagem está {y:certa}?",
+    "ans": "Leia as cinco antes de arrastar.",
+    "enun": "Antes de sair para o campo, um recenseador mandou mensagens à equipe. Qual delas emprega o pronome pessoal de acordo com a norma-padrão?",
+    "alts": [
+     "O supervisor deixou o mapa do setor para mim conferir.",
+     "Não houve desentendimento entre eu e o produtor.",
+     "Me empresta o carregador do tablet?",
+     "A supervisora trouxe os questionários para eu revisar.",
+     "O produtor disse que viu ela perto da porteira."
+    ],
+    "peg_titulo": "Sua vez",
+    "peg": "Comenta só a letra que você marcou!",
+    "rodape": "arraste para ver a resposta →"
+   },
+   {
+    "hook": "Resposta: letra {y:D}",
+    "cartao": "D",
+    "ans": "Em D, o pronome **eu** é o sujeito de “revisar”.",
+    "steps": [
+     [
+      "A",
+      "para eu conferir"
+     ],
+     [
+      "B",
+      "entre mim e o produtor"
+     ],
+     [
+      "C",
+      "Empresta-me o carregador do tablet?"
+     ],
+     [
+      "E",
+      "viu-a perto da porteira"
+     ]
+    ],
+    "regra_titulo": "ATALHO",
+    "regra": "O pronome faz a ação do verbo? Use <b>eu</b>: para eu revisar.<br>Sem verbo: para mim, entre mim e você.",
+    "peg": "A letra A engana porque é assim que a gente fala. Mas quem confere é a pessoa: “para eu conferir”."
+   }
+  ]
+ },
+ {
+  "s": "IBGE",
+  "topo": "IBGE Recenseador · edital",
+  "hook": "O que levar no {y:dia da prova}",
+  "ans": "O edital manda chegar com **3 itens**:",
+  "steps": [
+   [
+    "1",
+    "caneta esferográfica azul ou preta, de corpo transparente"
+   ],
+   [
+    "2",
+    "documento de identificação original e com foto"
+   ],
+   [
+    "3",
+    "comprovante de inscrição"
+   ]
+  ],
+  "regra_titulo": "NÃO PODE",
+  "regra": "calculadora, lápis, lapiseira, borracha, corretor, relógio, boné e óculos escuros",
+  "peg_titulo": "Fique atento",
+  "peg": "Cópia do documento não vale, nem autenticada. Celular só desligado, no envelope que o fiscal entrega.",
+  "fonte": "Fonte: Edital IBGE nº 3/2026 (Cesgranrio), itens 10.8 a 10.8.4, 10.20 e 10.30."
+ }
+]
