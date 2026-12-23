@@ -1,0 +1,79 @@
+[
+ {
+  "s": "PT",
+  "topo": "Questão do dia · Português",
+  "tag": "treino no estilo Cesgranrio",
+  "slides": [
+   {
+    "hook": "Qual frase não tem {y:erro}?",
+    "ans": "Olhe só os verbos antes de arrastar.",
+    "enun": "Ao preparar orientações para a equipe do Censo Agro, um supervisor escreveu as frases abaixo. Em qual delas todos os verbos estão flexionados de acordo com a norma-padrão?",
+    "alts": [
+     "Quando você ver o produtor, avise que a visita foi remarcada.",
+     "Se o tablet não manter a carga, troque a bateria.",
+     "Se os produtores se oporem à entrevista, registre a recusa.",
+     "Se o supervisor intervir na conversa, anote o motivo.",
+     "Quando os recenseadores vierem ao escritório, tragam os questionários."
+    ],
+    "peg_titulo": "Sua vez",
+    "peg": "Comenta só a letra que você marcou!",
+    "rodape": "arraste para ver a resposta →"
+   },
+   {
+    "hook": "Resposta: letra {y:E}",
+    "cartao": "E",
+    "ans": "Em E, **vierem** é o futuro do subjuntivo de vir.",
+    "steps": [
+     [
+      "A",
+      "Quando você vir o produtor"
+     ],
+     [
+      "B",
+      "Se o tablet não mantiver a carga"
+     ],
+     [
+      "C",
+      "Se os produtores se opuserem"
+     ],
+     [
+      "D",
+      "Se o supervisor intervier"
+     ]
+    ],
+    "regra_titulo": "ATALHO",
+    "regra": "Tire o <b>-ram</b> do pretérito:<br>viram → <b>vir</b><br>mantiveram → <b>mantiver</b><br>opuseram → <b>opuser</b>",
+    "peg": "A letra A engana porque é como a gente fala. Mas o futuro do subjuntivo de ver é vir: quando você vir."
+   }
+  ]
+ },
+ {
+  "s": "IBGE",
+  "topo": "IBGE Recenseador · edital",
+  "hook": "O relógio do {y:dia da prova}",
+  "ans": "São **4 horas**, das 13h às 17h de Brasília.",
+  "steps": [
+   [
+    "13h",
+    "começa a prova (as 4 horas incluem instruções, digital e cartão-resposta)"
+   ],
+   [
+    "15h",
+    "só a partir daqui pode sair da sala; sair antes elimina"
+   ],
+   [
+    "16h",
+    "na última hora, já pode sair levando o caderno de questões"
+   ],
+   [
+    "17h",
+    "fim da prova; o cartão-resposta é sempre entregue ao fiscal"
+   ]
+  ],
+  "regra_titulo": "PORTÃO",
+  "regra": "O horário de abertura e fechamento sai no Cartão de Confirmação (CCI), previsto para 26/01/2027.",
+  "peg_titulo": "Fique atento",
+  "peg": "É horário de Brasília. Se seu estado tem outro fuso, converta antes de sair de casa.",
+  "fonte": "Fonte: Edital IBGE nº 3/2026, itens 10.1, 10.2, 10.4, 10.7.8, 10.17 a 10.19 e Anexo IV."
+ }
+]
