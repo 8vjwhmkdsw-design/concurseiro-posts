@@ -1,0 +1,72 @@
+[
+ {
+  "s": "MAT",
+  "topo": "Questão do dia · Matemática",
+  "tag": "treino no estilo Cesgranrio",
+  "slides": [
+   {
+    "hook": "Qual é a {y:área total}?",
+    "ans": "Monte as frações antes de arrastar.",
+    "enun": "Durante uma entrevista do Censo Agro, um produtor informou que ocupa 3/5 da área do estabelecimento com pastagem e 1/4 com lavoura. O restante, 21 hectares, é coberto por mata. Qual é a área total do estabelecimento?",
+    "alts": [
+     "35 hectares",
+     "84 hectares",
+     "105 hectares",
+     "140 hectares",
+     "420 hectares"
+    ],
+    "peg_titulo": "Sua vez",
+    "peg": "Comenta só a letra que você marcou!",
+    "rodape": "arraste para ver a resposta →"
+   },
+   {
+    "hook": "Resposta: letra {y:D}",
+    "cartao": "D",
+    "ans": "A área total é de **140 hectares**.",
+    "steps": [
+     [
+      "1º",
+      "3/5 + 1/4 = 12/20 + 5/20 = 17/20"
+     ],
+     [
+      "2º",
+      "Mata: 20/20 − 17/20 = 3/20"
+     ],
+     [
+      "3º",
+      "3/20 = 21 ha, então 1/20 = 7 ha"
+     ],
+     [
+      "4º",
+      "Total: 20 × 7 = 140 ha"
+     ]
+    ],
+    "regra_titulo": "ATALHO",
+    "regra": "Ache a fração que <b>sobra</b>.<br>Divida pelo numerador e multiplique pelo denominador:<br>21 ÷ 3 × 20 = <b>140</b>",
+    "peg": "A letra B (84) é só a pastagem. Releia: a questão pede a área total."
+   }
+  ]
+ },
+ {
+  "s": "MAT",
+  "topo": "Matemática · resumo",
+  "hook": "Regra de três: {y:direta} ou inversa?",
+  "ans": "Pergunte: se uma grandeza **aumenta**, a outra aumenta ou diminui?",
+  "cards": [
+   {
+    "lab": "01 · direta",
+    "w": "mesmo sentido",
+    "d": "Mesmo ritmo: 6 entrevistas em 4 h. E 9?",
+    "e": "6x = 9 × 4 → x = [[6 h]]"
+   },
+   {
+    "lab": "02 · inversa",
+    "w": "sentido oposto",
+    "d": "2 recenseadores fecham o setor em 12 dias. E 3?",
+    "e": "3x = 2 × 12 → x = [[8 dias]]"
+   }
+  ],
+  "regra": "Direta: multiplica <b>cruzado</b>.<br>Inversa: o produto se mantém, <b>2 × 12 = 3 × x</b>.",
+  "peg": "Mais recenseadores, menos dias. Se fizer como direta, dá 18 dias, e isso não faz sentido."
+ }
+]
