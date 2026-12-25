@@ -1,0 +1,73 @@
+[
+ {
+  "s": "PT",
+  "topo": "Questão do dia · Português",
+  "tag": "treino no estilo Cesgranrio",
+  "slides": [
+   {
+    "hook": "{y:Há} ou a? Mal ou mau?",
+    "ans": "Só uma está certa. Ache antes de arrastar.",
+    "enun": "Em anotações e mensagens de uma semana de coleta do Censo Agro, um recenseador escreveu as frases abaixo. Qual delas está de acordo com a norma-padrão da língua portuguesa?",
+    "alts": [
+     "A equipe visitou o estabelecimento a duas semanas.",
+     "O produtor reclamou que foi mau atendido na última visita.",
+     "A sede da fazenda fica a dois quilômetros da porteira.",
+     "Aonde fica o posto de coleta mais próximo?",
+     "Saímos mais cedo afim de evitar a chuva."
+    ],
+    "peg_titulo": "Sua vez",
+    "peg": "Comenta só a letra que você marcou!",
+    "rodape": "arraste para ver a resposta →"
+   },
+   {
+    "hook": "Resposta: letra {y:C}",
+    "cartao": "C",
+    "ans": "Distância pede **a**: fica a dois quilômetros.",
+    "steps": [
+     [
+      "A",
+      "visitou há duas semanas (tempo que já passou)"
+     ],
+     [
+      "B",
+      "foi mal atendido (o contrário de bem)"
+     ],
+     [
+      "D",
+      "Onde fica…? (ficar não pede a)"
+     ],
+     [
+      "E",
+      "a fim de evitar (ideia de finalidade)"
+     ]
+    ],
+    "regra_titulo": "ATALHO",
+    "regra": "Cabe <b>faz</b>? Use <b>há</b>.<br>Cabe <b>bem</b>? Use <b>mal</b>.<br><b>Aonde</b> só com ir, chegar, levar.",
+    "peg": "A letra A engana porque parece igual à C. Mas tempo que já passou pede há: faz duas semanas."
+   }
+  ]
+ },
+ {
+  "s": "IBGE",
+  "topo": "IBGE Recenseador · edital",
+  "hook": "Qual {y:documento} vale na prova?",
+  "ans": "Só **original e com foto**. Cópia não vale, nem autenticada.",
+  "cards": [
+   {
+    "lab": "✓ vale",
+    "w": "aceitos",
+    "d": "RG, CNH, carteira de trabalho, passaporte, reservista, carteira de conselho profissional"
+   },
+   {
+    "lab": "✗ não vale",
+    "w": "recusados",
+    "d": "CPF, título de eleitor impresso, certidão de nascimento, carteira de estudante, protocolo"
+   }
+  ],
+  "regra_titulo": "NO CELULAR",
+  "regra": "Vale documento digital com foto, aberto no app oficial: <b>e-Título</b>, <b>CNH digital</b> e <b>identidade digital</b>.",
+  "peg_titulo": "Perdeu o documento?",
+  "peg": "Leve o boletim de ocorrência de perda, roubo ou furto, emitido no máximo 10 dias antes da prova.",
+  "fonte": "Fonte: Edital IBGE nº 3/2026, itens 10.8 a 10.10."
+ }
+]
