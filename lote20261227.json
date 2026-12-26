@@ -1,0 +1,84 @@
+[
+ {
+  "s": "MAT",
+  "topo": "Questão do dia · Matemática",
+  "tag": "treino no estilo Cesgranrio",
+  "slides": [
+   {
+    "hook": "A que horas ele {y:terminou}?",
+    "ans": "Faça no papel antes de arrastar.",
+    "enun": "Em um dia de coleta do Censo Agro, um recenseador fez 4 entrevistas, cada uma com duração de 1 h 25 min. Entre uma entrevista e a seguinte, ele gastou 35 min de deslocamento. Se a primeira entrevista começou às 7 h 50 min, a que horas terminou a última?",
+    "alts": [
+     "13 h 30 min",
+     "13 h 55 min",
+     "14 h 15 min",
+     "15 h 15 min",
+     "15 h 50 min"
+    ],
+    "peg_titulo": "Sua vez",
+    "peg": "Comenta só a letra que você marcou!",
+    "rodape": "arraste para ver a resposta →"
+   },
+   {
+    "hook": "Resposta: letra {y:D}",
+    "cartao": "D",
+    "ans": "A última entrevista terminou às **15 h 15 min**.",
+    "steps": [
+     [
+      "1º",
+      "Entrevistas: 4 × 1 h 25 min = 5 h 40 min"
+     ],
+     [
+      "2º",
+      "Deslocamentos: só 3 × 35 min = 1 h 45 min"
+     ],
+     [
+      "3º",
+      "Total: 5 h 40 min + 1 h 45 min = 7 h 25 min"
+     ],
+     [
+      "4º",
+      "7 h 50 min + 7 h 25 min = 15 h 15 min"
+     ]
+    ],
+    "regra_titulo": "ATALHO",
+    "regra": "1 hora = <b>60 minutos</b>, não 100.<br>4 entrevistas têm só <b>3 intervalos</b>.",
+    "peg": "A letra E (15 h 50) soma um deslocamento a mais. Depois da última entrevista, não há viagem."
+   }
+  ]
+ },
+ {
+  "s": "PT",
+  "topo": "Português · resumo",
+  "hook": "Qual é a {y:classe} da palavra?",
+  "ans": "Não decore lista. Faça o {y:teste} na frase.",
+  "cards": [
+   {
+    "lab": "01 · substantivo",
+    "w": "aceita o/um",
+    "d": "Dá nome e aceita artigo antes.",
+    "e": "[[o produtor]], [[a colheita]]"
+   },
+   {
+    "lab": "02 · adjetivo",
+    "w": "concorda",
+    "d": "Caracteriza o substantivo e varia com ele.",
+    "e": "terra [[fértil]], terras [[férteis]]"
+   },
+   {
+    "lab": "03 · advérbio",
+    "w": "não varia",
+    "d": "Modifica verbo, adjetivo ou outro advérbio.",
+    "e": "chegaram [[cedo]], [[muito]] cansados"
+   },
+   {
+    "lab": "04 · verbo",
+    "w": "muda o tempo",
+    "d": "Muda de forma com hoje, ontem e amanhã.",
+    "e": "[[visita]], [[visitou]], [[visitará]]"
+   }
+  ],
+  "regra": "Quem decide a classe é o uso na frase, não a palavra sozinha.",
+  "peg": "Em “o jantar atrasou”, jantar é substantivo (veio com o). Em “vamos jantar”, é verbo."
+ }
+]
