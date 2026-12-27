@@ -1,0 +1,54 @@
+[
+ {
+  "s": "PT",
+  "topo": "Questão do dia · Português",
+  "tag": "treino no estilo Cesgranrio",
+  "slides": [
+   {
+    "hook": "Onde vai a {y:vírgula}?",
+    "ans": "Leia as cinco com calma antes de arrastar.",
+    "enun": "Ao revisar as anotações e mensagens de um dia de coleta do Censo Agro, uma supervisora separou as frases abaixo. Qual delas está pontuada de acordo com a norma-padrão da língua portuguesa?",
+    "alts": [
+     "Os produtores da comunidade ribeirinha, responderam a todas as perguntas.",
+     "Na propriedade, o produtor cria bois, porcos e galinhas.",
+     "Dona Lúcia a senhora pode confirmar o seu nome completo?",
+     "A supervisora, Marta revisou os questionários do setor.",
+     "A equipe entregou, os questionários preenchidos ao supervisor."
+    ],
+    "peg_titulo": "Sua vez",
+    "peg": "Comenta só a letra que você marcou!",
+    "rodape": "arraste para ver a resposta →"
+   },
+   {
+    "hook": "Resposta: letra {y:B}",
+    "cartao": "B",
+    "ans": "Só a **B** usa a vírgula como manda a norma.",
+    "steps": [
+     ["A", "Os produtores… responderam (sujeito e verbo sem vírgula)"],
+     ["C", "Dona Lúcia, a senhora… (vocativo leva vírgula)"],
+     ["D", "A supervisora, Marta, revisou… (aposto: duas vírgulas)"],
+     ["E", "entregou os questionários (verbo e objeto sem vírgula)"]
+    ],
+    "regra_titulo": "ATALHO",
+    "regra": "Sujeito, verbo e complemento: <b>sem vírgula</b> entre eles.<br>Vocativo e aposto: <b>isolados</b>.",
+    "peg": "A letra C parece mensagem de celular, onde quase ninguém usa vírgula. Na norma-padrão, quem é chamado (Dona Lúcia) vem separado."
+   }
+  ]
+ },
+ {
+  "s": "IBGE",
+  "topo": "IBGE Recenseador · contagem",
+  "hook": "A semana da {y:virada}",
+  "stat": ["34", "dias até 31/01/2027<br>(prova das 13h às 17h)"],
+  "ans": "O que revisar de **28/12 a 03/01**:",
+  "steps": [
+   ["PT", "pontuação, acentuação e classes de palavras"],
+   ["MAT", "frações, regra de três e medidas de tempo"],
+   ["CT", "apostila oficial: vale 30 das 60 questões"],
+   ["Treino", "1 simulado de 60 questões em 4 horas"]
+  ],
+  "peg_titulo": "Fique atento",
+  "peg": "Calculadora é proibida na prova. Faça as contas de Matemática no papel desde já.",
+  "fonte": "Fonte: Edital IBGE nº 3/2026 (Cesgranrio), itens 10.1, 10.2, 10.6 e 10.20."
+ }
+]
