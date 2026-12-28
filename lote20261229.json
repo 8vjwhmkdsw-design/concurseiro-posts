@@ -1,0 +1,91 @@
+[
+ {
+  "s": "MAT",
+  "topo": "Questão do dia · Matemática",
+  "tag": "treino no estilo Cesgranrio",
+  "slides": [
+   {
+    "hook": "Olho no {y:quadro}",
+    "ans": "Sem calculadora, como na prova.",
+    "enun": "Meta e visitas de uma equipe do Censo Agro na semana:<table style=\"width:100%;border-collapse:collapse;margin:12px 0 10px;font-size:30px;line-height:1.25\"><tr style=\"background:var(--l);color:var(--c);font-weight:800;font-size:22px;letter-spacing:.06em;text-transform:uppercase\"><td style=\"padding:7px 16px;border-radius:12px 0 0 12px\">Recenseador</td><td style=\"padding:7px 16px;text-align:center\">Meta</td><td style=\"padding:7px 16px;text-align:center;border-radius:0 12px 12px 0\">Visitados</td></tr><tr style=\"border-bottom:2px dashed #e3dac7\"><td style=\"padding:5px 16px\">Ana</td><td style=\"padding:5px 16px;text-align:center\">40</td><td style=\"padding:5px 16px;text-align:center\">36</td></tr><tr style=\"border-bottom:2px dashed #e3dac7\"><td style=\"padding:5px 16px\">Bruno</td><td style=\"padding:5px 16px;text-align:center\">35</td><td style=\"padding:5px 16px;text-align:center\">35</td></tr><tr style=\"border-bottom:2px dashed #e3dac7\"><td style=\"padding:5px 16px\">Carla</td><td style=\"padding:5px 16px;text-align:center\">45</td><td style=\"padding:5px 16px;text-align:center\">38</td></tr><tr><td style=\"padding:5px 16px\">Davi</td><td style=\"padding:5px 16px;text-align:center\">30</td><td style=\"padding:5px 16px;text-align:center\">32</td></tr></table>Considerando só quem não atingiu a meta, quantos estabelecimentos faltaram, no total?",
+    "alts": [
+     "4",
+     "7",
+     "9",
+     "11",
+     "13"
+    ],
+    "peg_titulo": "Sua vez",
+    "peg": "Comenta só a letra que você marcou!",
+    "rodape": "arraste para ver a resposta →"
+   },
+   {
+    "hook": "Resposta: letra {y:D}",
+    "cartao": "D",
+    "ans": "Faltaram **11** estabelecimentos.",
+    "steps": [
+     [
+      "Ana",
+      "40 − 36 = 4 (faltaram)"
+     ],
+     [
+      "Bruno",
+      "35 − 35 = 0 (atingiu a meta)"
+     ],
+     [
+      "Carla",
+      "45 − 38 = 7 (faltaram)"
+     ],
+     [
+      "Davi",
+      "32 &gt; 30 (passou da meta)"
+     ],
+     [
+      "Total",
+      "4 + 7 = 11"
+     ]
+    ],
+    "regra_titulo": "ATALHO",
+    "regra": "Primeiro separe quem ficou <b>abaixo</b> da meta. Só depois some o que faltou.",
+    "peg": "A letra C (9) faz a conta da equipe toda (150&nbsp;−&nbsp;141). Aí as 2 visitas a mais do Davi escondem parte do que faltou."
+   }
+  ]
+ },
+ {
+  "s": "IBGE",
+  "topo": "IBGE Recenseador · edital",
+  "hook": "O calendário até o {y:resultado}",
+  "ans": "Datas **previstas** no cronograma do edital:",
+  "steps": [
+   [
+    "26/01",
+    "Cartão de Confirmação (CCI), com o horário do portão"
+   ],
+   [
+    "31/01",
+    "prova, das 13h às 17h (horário de Brasília)"
+   ],
+   [
+    "01/02",
+    "gabarito preliminar no site da Cesgranrio"
+   ],
+   [
+    "02 e 03/02",
+    "prazo de recurso contra questões e gabarito"
+   ],
+   [
+    "05/03",
+    "resultado preliminar e imagem do <span style=\"white-space:nowrap\">cartão-resposta</span>"
+   ],
+   [
+    "30/04",
+    "resultado final"
+   ]
+  ],
+  "regra_titulo": "RECURSO",
+  "regra": "Só pelo site da Cesgranrio, com fundamentação e <b>sem se identificar</b> no texto.",
+  "peg_titulo": "Fique atento",
+  "peg": "Não existe segunda chamada. Quem falta no dia 31 é eliminado.",
+  "fonte": "Fonte: Edital IBGE nº 3/2026 (Cesgranrio), itens 10.1, 10.4, 10.16, 10.38, 10.39 e Anexo IV."
+ }
+]
