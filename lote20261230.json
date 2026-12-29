@@ -1,0 +1,84 @@
+[
+ {
+  "s": "PT",
+  "topo": "Questão do dia · Português",
+  "tag": "treino no estilo Cesgranrio",
+  "slides": [
+   {
+    "hook": "Qual é o {y:sentido}?",
+    "ans": "Leia a frase inteira antes de arrastar.",
+    "enun": "Um supervisor do Censo Agro deixou este aviso para a equipe:<span style=\"display:block;margin:14px 0 14px;padding:2px 0 2px 24px;border-left:6px solid var(--c);font-style:italic\">“Amanhã cedo, vamos <b>levantar</b> os dados das propriedades que ficam depois do rio.”</span>No aviso, a palavra “levantar” pode ser substituída, sem alteração de sentido, por:",
+    "alts": [
+     "erguer",
+     "acordar",
+     "construir",
+     "encerrar",
+     "coletar"
+    ],
+    "peg_titulo": "Sua vez",
+    "peg": "Comenta só a letra que você marcou!",
+    "rodape": "arraste para ver a resposta →"
+   },
+   {
+    "hook": "Resposta: letra {y:E}",
+    "cartao": "E",
+    "ans": "No aviso, levantar os dados é **coletar** os dados.",
+    "steps": [
+     [
+      "A",
+      "erguer: levantar a caixa do chão"
+     ],
+     [
+      "B",
+      "acordar: levantar cedo da cama"
+     ],
+     [
+      "C",
+      "construir: levantar um muro"
+     ],
+     [
+      "D",
+      "encerrar: levantar a sessão"
+     ],
+     [
+      "E",
+      "coletar: levantar os dados ✓"
+     ]
+    ],
+    "regra_titulo": "ATALHO",
+    "regra": "Ponha cada alternativa no lugar da palavra e leia a frase toda. Só uma mantém o sentido.",
+    "peg": "O “cedo” puxa para “acordar” (letra B). Mas o que se levanta aqui são os dados, não as pessoas."
+   }
+  ]
+ },
+ {
+  "s": "MAT",
+  "topo": "Matemática · resumo",
+  "hook": "Tonelada, quilo e {y:grama}",
+  "ans": "Entre uma unidade e a outra, a conta é {y:1.000}.",
+  "cards": [
+   {
+    "lab": "01 · tonelada → quilo",
+    "w": "× 1.000",
+    "e": "2,5 t = [[2.500 kg]]"
+   },
+   {
+    "lab": "02 · quilo → tonelada",
+    "w": "÷ 1.000",
+    "e": "750 kg = [[0,75 t]]"
+   },
+   {
+    "lab": "03 · quilo → grama",
+    "w": "× 1.000",
+    "e": "1,2 kg = [[1.200 g]]"
+   },
+   {
+    "lab": "04 · grama → quilo",
+    "w": "÷ 1.000",
+    "e": "350 g = [[0,35 kg]]"
+   }
+  ],
+  "regra": "Da unidade <b>maior</b> para a menor, multiplique. Da <b>menor</b> para a maior, divida.",
+  "peg": "Meia tonelada (0,5 t) equivale a 500 kg, não a 50 kg. Ande 3 casas com a vírgula."
+ }
+]
