@@ -1,0 +1,79 @@
+[
+ {
+  "s": "MAT",
+  "topo": "Questão do dia · Matemática",
+  "tag": "treino no estilo Cesgranrio",
+  "slides": [
+   {
+    "hook": "Qual é a {y:razão}?",
+    "ans": "Faça a conta no papel antes de arrastar.",
+    "enun": "Em um setor do Censo Agro, um recenseador visitou 120 estabelecimentos agropecuários. Em 45 deles havia criação de galinhas; nos demais, não havia. A razão entre o número de estabelecimentos com criação de galinhas e o número de estabelecimentos sem criação de galinhas é",
+    "alts": [
+     "3/8",
+     "3/5",
+     "5/8",
+     "8/5",
+     "5/3"
+    ],
+    "peg_titulo": "Sua vez",
+    "peg": "Comenta só a letra que você marcou!",
+    "rodape": "arraste para ver a resposta →"
+   },
+   {
+    "hook": "Resposta: letra {y:B}",
+    "cartao": "B",
+    "ans": "A razão é **3/5**, ou seja, 3 para 5.",
+    "steps": [
+     [
+      "1º",
+      "Sem galinhas: 120 − 45 = 75"
+     ],
+     [
+      "2º",
+      "Com para sem: 45/75"
+     ],
+     [
+      "3º",
+      "Divida os dois por 15: 3/5"
+     ]
+    ],
+    "regra_titulo": "ATALHO",
+    "regra": "Razão entre A e B = A&nbsp;÷&nbsp;B, <b>na ordem</b> em que o enunciado escreve.",
+    "peg": "A letra A (3/8) compara com o total de 120. A letra E (5/3) inverte a ordem."
+   }
+  ]
+ },
+ {
+  "s": "IBGE",
+  "topo": "IBGE Recenseador · edital",
+  "hook": "O que {y:conferir} em janeiro",
+  "ans": "Datas **previstas** no cronograma do edital:",
+  "cards": [
+   {
+    "lab": "05/01",
+    "w": "Inscrição",
+    "d": "Sai a lista definitiva. Confira se a sua foi deferida."
+   },
+   {
+    "lab": "até o resultado",
+    "w": "Dados em dia",
+    "d": "E-mail, telefone e endereço certos no site da Cesgranrio."
+   },
+   {
+    "lab": "26/01",
+    "w": "Cartão (CCI)",
+    "d": "Traz o horário de abertura e fechamento do portão."
+   },
+   {
+    "lab": "26 a 29/01",
+    "w": "Tire dúvidas",
+    "d": "Atendimento sobre local de prova, atendimento especializado e CCI."
+   }
+  ],
+  "regra_titulo": "INFORMAÇÕES",
+  "regra": "Telefone <b>0800 701 2028</b> ou site da Cesgranrio.",
+  "peg_titulo": "Fique atento",
+  "peg": "Prova em local diferente do previsto no CCI elimina. E não vale dizer que não sabia.",
+  "fonte": "Fonte: Edital IBGE nº 3/2026, itens 7.26.2, 10.4, 10.5, 10.27, 13.15, 15.16 e Anexo IV."
+ }
+]
