@@ -1,0 +1,84 @@
+[
+ {
+  "s": "PT",
+  "topo": "Questão do dia · Português",
+  "tag": "treino no estilo Cesgranrio",
+  "slides": [
+   {
+    "hook": "O que diz a {y:mensagem}?",
+    "ans": "Volte ao texto antes de arrastar.",
+    "enun": "Um supervisor do Censo Agro mandou esta mensagem para a equipe:<span style=\"display:block;margin:14px 0 14px;padding:2px 0 2px 24px;border-left:6px solid var(--c);font-style:italic\">“Antes de sair, carreguem o tablet. Se o produtor não estiver em casa, voltem outro dia. Só marquem recusa se ele disser que não quer responder.”</span>De acordo com a mensagem, o recenseador deve",
+    "alts": [
+     "marcar recusa se não encontrar o produtor em casa.",
+     "carregar o tablet ao chegar à propriedade.",
+     "voltar outro dia se o produtor não estiver em casa.",
+     "marcar recusa se o produtor pedir outro dia.",
+     "esperar na propriedade até o produtor chegar."
+    ],
+    "peg_titulo": "Sua vez",
+    "peg": "Comenta só a letra que você marcou!",
+    "rodape": "arraste para ver a resposta →"
+   },
+   {
+    "hook": "Resposta: letra {y:C}",
+    "cartao": "C",
+    "ans": "Produtor fora de casa: a ordem é **voltar outro dia**.",
+    "steps": [
+     [
+      "A",
+      "não estar em casa não é recusa"
+     ],
+     [
+      "B",
+      "o tablet é carregado antes de sair"
+     ],
+     [
+      "C",
+      "fora de casa → voltar outro dia ✓"
+     ],
+     [
+      "D",
+      "pedir outro dia não é dizer “não quero”"
+     ],
+     [
+      "E",
+      "a mensagem manda voltar, não esperar"
+     ]
+    ],
+    "regra_titulo": "ATALHO",
+    "regra": "Ache as condições (<b>se</b>, <b>só</b>, <b>antes de</b>) e confira se a alternativa respeita cada uma.",
+    "peg": "A letra A troca ausência por recusa. O “só” deixa a recusa para um caso: o produtor dizer que não quer responder."
+   }
+  ]
+ },
+ {
+  "s": "PT",
+  "topo": "Português · resumo",
+  "hook": "O nome também pede {y:preposição}",
+  "ans": "Vale decorar o par: o nome e a {y:preposição} que ele pede.",
+  "cards": [
+   {
+    "lab": "01 · pede “com”",
+    "w": "compatível com",
+    "e": "A visita é [[compatível com]] a rotina da fazenda."
+   },
+   {
+    "lab": "02 · pede “a”",
+    "w": "superior a",
+    "e": "A colheita foi [[superior a]] 10 toneladas."
+   },
+   {
+    "lab": "03 · pede “a”",
+    "w": "favorável a",
+    "e": "O tempo está [[favorável à]] colheita."
+   },
+   {
+    "lab": "04 · pede “a”",
+    "w": "preferível a",
+    "e": "Sair cedo é [[preferível a]] pegar chuva."
+   }
+  ],
+  "regra": "Quem escolhe a preposição é o <b>nome</b>. Se ele pede “a” e vem palavra feminina com artigo, há crase: favorável <b>à</b> colheita.",
+  "peg": "“Preferível do que” está errado. “Mais preferível” também: preferível já traz a ideia de mais."
+ }
+]
