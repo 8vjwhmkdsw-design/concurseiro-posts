@@ -1,0 +1,83 @@
+[
+ {
+  "s": "MAT",
+  "topo": "Questão do dia · Matemática",
+  "tag": "treino no estilo Cesgranrio",
+  "slides": [
+   {
+    "hook": "Quantos {y:lotes}?",
+    "ans": "Sem calculadora, como vai ser na prova.",
+    "enun": "Durante uma entrevista do Censo Agro, um produtor contou que vai separar a colheita em lotes para vender: são 48 sacas de milho e 36 sacas de feijão. Cada lote terá um só tipo de grão, todos os lotes terão a mesma quantidade de sacas, e essa quantidade deve ser a maior possível. Quantos lotes ele vai formar?",
+    "alts": [
+     "7",
+     "12",
+     "14",
+     "21",
+     "42"
+    ],
+    "peg_titulo": "Sua vez",
+    "peg": "Comenta só a letra que você marcou!",
+    "rodape": "arraste para ver a resposta →"
+   },
+   {
+    "hook": "Resposta: letra {y:A}",
+    "cartao": "A",
+    "ans": "Ele vai formar **7 lotes** de 12 sacas.",
+    "steps": [
+     [
+      "1º",
+      "Sacas por lote: MDC(48, 36) = 12"
+     ],
+     [
+      "2º",
+      "Milho: 48 ÷ 12 = 4 lotes"
+     ],
+     [
+      "3º",
+      "Feijão: 36 ÷ 12 = 3 lotes"
+     ],
+     [
+      "4º",
+      "Total: 4 + 3 = 7 lotes"
+     ]
+    ],
+    "regra_titulo": "ATALHO",
+    "regra": "Partes iguais e <b>a maior possível</b>? É o MDC. Depois divida cada total por ele e some.",
+    "peg": "A letra B (12) é quantas sacas vão em cada lote, não quantos lotes. Releia a pergunta."
+   }
+  ]
+ },
+ {
+  "s": "IBGE",
+  "topo": "IBGE Recenseador · edital",
+  "hook": "Não perca ponto no {y:cartão-resposta}",
+  "ans": "Só ele vale na correção. O que diz o edital:",
+  "cards": [
+   {
+    "lab": "01 · marcação",
+    "w": "Uma letra só",
+    "d": "Duas marcadas ou nenhuma: a questão vale zero."
+   },
+   {
+    "lab": "02 · rasura",
+    "w": "Sem emenda",
+    "d": "Rasura ou emenda também zera a questão."
+   },
+   {
+    "lab": "03 · caneta",
+    "w": "Azul ou preta",
+    "d": "Esferográfica, preenchendo o campo inteiro."
+   },
+   {
+    "lab": "04 · cuidado",
+    "w": "Sem troca",
+    "d": "Errou? O cartão não é trocado. Não dobre nem molhe."
+   }
+  ],
+  "regra_titulo": "CONFIRA",
+  "regra": "Nome, nº de inscrição, data de nascimento e nº do documento no cartão.",
+  "peg_titulo": "Fique atento",
+  "peg": "As 4 horas já incluem passar as respostas para o cartão. Marcou só no caderno? Não conta.",
+  "fonte": "Fonte: Edital IBGE nº 3/2026, itens 10.2 e 10.7.1 a 10.7.7."
+ }
+]
